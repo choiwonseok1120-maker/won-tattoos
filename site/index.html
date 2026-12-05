@@ -190,6 +190,13 @@ legend{font-weight:700;margin-bottom:6px;font-size:14px}
 .steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--olive);color:var(--bg);font:700 17px Outfit,sans-serif;margin-bottom:10px}
 .steps h3{margin:0 0 4px;font-size:16px}
 .steps p{margin:0;font-size:14px;color:var(--mute)}
+.faq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.faq div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg)}
+.faq h3{margin:0 0 4px;font-size:15px;display:flex;gap:6px;align-items:center}
+.faq h3::before{content:"✓";color:var(--olive);font-weight:700}
+.faq p{margin:0;font-size:13.5px;color:var(--mute)}
+.ask{margin:12px 0 0;font-size:14px;color:var(--mute)}.ask a{color:inherit;font-weight:700}
+@media(max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}}
 .dep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:36px}
 .depbox{background:#6fb8dc;color:#fff;border-radius:18px;padding:20px 24px}
 .depbox .num{font-size:clamp(34px,4.4vw,48px);font-weight:700;line-height:1.05;display:block}
@@ -335,7 +342,7 @@ footer .logo{font-size:34px}
         <div class="szhead"><span data-t="lSize">サイズ（長い方の辺）</span><div class="sznow"><b class="num" id="szv2">7</b><small>cm</small></div></div>
         <div class="rwrap"><input type="range" class="rng" id="szr2" min="1" max="20" step="0.5" value="7" aria-label="Size (cm)"><div class="ticks" id="ticks2"></div></div>
         <div class="szprice"><span data-t="rBase">基本料金</span><b class="num" id="szp"></b></div>
-        <p class="hint" data-t="slHint">だいたいの大きさを選んでください。正確なサイズと最終デザインは施術当日に一緒に決めるので、今ぴったりでなくても大丈夫です。</p>
+        <p class="hint" data-t="slHint">だいたいの大きさを選んでください。正確なサイズは施術当日に一緒に決めます。</p>
       </fieldset>
       <fieldset><legend data-t="lPets">ペットの数（1日5匹まで）</legend><div class="seg" id="pets"></div></fieldset>
       <fieldset><legend data-t="lAdd">文字・ワンポイント</legend><div class="chk" id="addons"></div></fieldset>
@@ -361,6 +368,12 @@ footer .logo{font-size:34px}
     <li><h3 data-t="b3h">デポジット</h3><p data-t="b3p">¥10,000をお支払いいただき、ご予約確定です。</p></li>
     <li><h3 data-t="b4h">施術当日</h3><p data-t="b4p">料金からデポジットを差し引いた残額をお支払いください。</p></li>
   </ol>
+  <div class="faq">
+    <div><h3 data-t="q1h">サイズ・デザインは当日に一緒に</h3><p data-t="q1p">施術当日、位置を一緒に見ながら、より正確なサイズとデザインを決められます。</p></div>
+    <div><h3 data-t="q2h">デザイン修正は無料</h3><p data-t="q2p">デザインの修正もできるのでご安心ください。修正に追加料金はかかりません。</p></div>
+    <div><h3 data-t="q3h">アフターケア</h3><p data-t="q3p">ケア方法は、ご予約確定後または施術後に詳しくご案内しています。</p></div>
+  </div>
+  <p class="ask" data-t="qAsk">その他ご不明な点は、<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">InstagramのDM</a>からお気軽にお問い合わせください。</p>
   <div class="dep">
     <div>
       <div class="depbox"><span data-t="s3h">デポジット</span><span class="num">¥10,000</span>
@@ -426,7 +439,14 @@ pH:['サイズごとに料金が決まります','Prices are set by size','사�
 pSub:['ペット1匹あたりの基本料金です。ブラック＆グレーはカラーより約15%低い料金です。','Base price for one pet. Black & grey is about 15% lower than color.','반려동물 1마리 기준 기본 금액입니다. 블랙 앤 그레이는 컬러보다 약 15% 낮은 금액이에요.','以下为一只宠物的基本价格。黑灰比彩色低约15%。','以下為一隻寵物的基本價格。黑灰比彩色低約15%。'],
 pMeasure:['顔だけでも全身でも、縦・横のうちいちばん長い辺でサイズを測ります。','Whether it\'s a face or a full body, size is measured by the longest side, width or height.','얼굴만이든 전신이든, 가로·세로 중 가장 긴 변을 기준으로 사이즈를 잽니다.','无论只纹脸部还是全身，都以长、宽中最长的一边为准。','無論只刺臉部還是全身，都以長、寬中最長的一邊為準。'],
 tNote:['ほかのサイズは下の見積もりでご確認ください。','Check other sizes in the estimate below.','다른 사이즈는 아래 견적에서 확인해 보세요.','其他尺寸请在下方估价中查看。','其他尺寸請在下方估價中查看。'],
-slHint:['だいたいの大きさを選んでください。正確なサイズと最終デザインは施術当日に一緒に決めるので、今ぴったりでなくても大丈夫です。','Pick a rough size. The exact size and final design are decided together on the day, so it doesn\'t need to be exact now.','대략적인 크기를 골라주세요. 정확한 사이즈와 최종 디자인은 시술 당일에 함께 정하니, 지금 딱 맞지 않아도 괜찮아요.','请选择大概的尺寸。准确尺寸和最终设计会在纹身当天一起确定，现在不必很精确。','請選擇大概的尺寸。準確尺寸和最終設計會在刺青當天一起確定，現在不必很精確。'],
+q1h:['サイズ・デザインは当日に一緒に','Size & design, decided together','사이즈·디자인은 당일 함께','尺寸与设计当天一起确定','尺寸與設計當天一起確定'],
+q1p:['施術当日、位置を一緒に見ながら、より正確なサイズとデザインを決められます。','On the day, we look at the placement together and choose the exact size and design.','시술 당일, 위치를 함께 보면서 더 정확한 사이즈와 디자인을 정할 수 있어요.','纹身当天，我们会一起看位置，确定更准确的尺寸和设计。','刺青當天，我們會一起看位置，確定更準確的尺寸和設計。'],
+q2h:['デザイン修正は無料','Free design changes','디자인 수정 무료','设计修改免费','設計修改免費'],
+q2p:['デザインの修正もできるのでご安心ください。修正に追加料金はかかりません。','The design can be adjusted, so no need to worry. Changes cost nothing extra.','디자인 수정도 가능하니 걱정하지 않으셔도 돼요. 수정에 추가 금액은 없습니다.','设计可以修改，请放心。修改不收取额外费用。','設計可以修改，請放心。修改不收取額外費用。'],
+q3h:['アフターケア','Aftercare','관리 방법','护理方法','護理方法'],
+q3p:['ケア方法は、ご予約確定後または施術後に詳しくご案内しています。','Aftercare is explained in detail once your booking is confirmed or after the session.','관리 방법은 예약 확정 후 또는 시술 후에 자세히 안내해 드려요.','护理方法会在预约确认后或纹身后详细说明。','護理方法會在預約確認後或刺青後詳細說明。'],
+qAsk:['その他ご不明な点は、<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">InstagramのDM</a>からお気軽にお問い合わせください。','Any other questions? Just send a <a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">DM on Instagram</a>.','그 외 궁금한 점은 <a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">인스타그램 DM</a>으로 연락 주시면 안내해 드릴게요.','其他问题请通过<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">Instagram私信</a>联系，我们会为您解答。','其他問題請透過<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">Instagram私訊</a>聯繫，我們會為您解答。'],
+slHint:['だいたいの大きさを選んでください。正確なサイズは施術当日に一緒に決めます。','Pick a rough size. The exact size is decided together on the day.','대략적인 크기를 골라주세요. 정확한 사이즈는 시술 당일에 함께 정해요.','请选择大概的尺寸。准确尺寸会在纹身当天一起确定。','請選擇大概的尺寸。準確尺寸會在刺青當天一起確定。'],
 pawMax:['10cmまで','Up to 10 cm','10cm까지','最大10cm','最大10cm'],
 tSize:['サイズ','Size','사이즈','尺寸','尺寸'],
 tColor:['カラー','Color','컬러','彩色','彩色'],
