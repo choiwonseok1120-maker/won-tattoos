@@ -89,11 +89,13 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10
 .measure svg{width:100%;height:auto;display:block;overflow:visible}
 .mlab{font:700 15px "Noto Sans JP","Noto Sans KR","Noto Sans SC",sans-serif;fill:#e0251b}
 .measure p{margin:12px 0 0;font-size:14px;color:#5d5b50}
-.tbl{overflow-x:auto}
+.tbl{overflow-x:auto;padding-top:14px;padding-right:6px}
 table{border-collapse:collapse;width:100%}
 th,td{padding:10px 10px;text-align:right;border-bottom:1px solid var(--line)}
 th{font-size:14px;vertical-align:bottom}
-th small{display:block;font-weight:400;color:var(--red);font-size:13px}
+th{white-space:nowrap}
+.bg{position:relative;display:inline-block}
+.off{position:absolute;right:-14px;top:-17px;transform:rotate(8deg);font:700 11px/1 Outfit,sans-serif;font-style:normal;color:#fff;background:var(--red);border-radius:999px;padding:4px 7px;box-shadow:0 2px 6px rgb(216 35 27/.3)}
 td:first-child,th:first-child{text-align:left}
 td{font:500 17px Outfit,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
 tbody tr:hover td{background:var(--card)}
@@ -257,7 +259,7 @@ footer .logo{font-size:34px}
       <p data-t="pMeasure">顔だけなら横幅、全身なら高さ（長い方の辺）でサイズを測ります。</p>
     </div>
     <div class="tbl"><table>
-      <thead><tr><th data-t="tSize">サイズ</th><th data-t="tColor">カラー</th><th>Black &amp; Grey<small>−15%</small></th><th>Paw Print</th></tr></thead>
+      <thead><tr><th data-t="tSize">サイズ</th><th data-t="tColor">カラー</th><th><span class="bg">Black &amp; Grey<i class="off">−15%</i></span></th><th>Paw Print</th></tr></thead>
       <tbody id="ptable"></tbody>
     </table></div>
   </div>
