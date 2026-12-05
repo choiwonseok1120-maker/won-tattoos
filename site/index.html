@@ -89,13 +89,11 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10
 .measure svg{width:100%;height:auto;display:block;overflow:visible}
 .mlab{font:700 15px "Noto Sans JP","Noto Sans KR","Noto Sans SC",sans-serif;fill:#e0251b}
 .measure p{margin:12px 0 0;font-size:14px;color:#5d5b50}
-.tbl{overflow-x:auto;padding-top:14px;padding-right:6px}
+.tbl{overflow-x:auto}
 table{border-collapse:collapse;width:100%}
 th,td{padding:10px 10px;text-align:right;border-bottom:1px solid var(--line)}
 th{font-size:14px;vertical-align:bottom}
 th{white-space:nowrap}
-.bg{position:relative;display:inline-block}
-.off{position:absolute;right:-14px;top:-17px;transform:rotate(8deg);font:700 11px/1 Outfit,sans-serif;font-style:normal;color:#fff;background:var(--red);border-radius:999px;padding:4px 7px;box-shadow:0 2px 6px rgb(216 35 27/.3)}
 td:first-child,th:first-child{text-align:left}
 td{font:500 17px Outfit,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
 tbody tr:hover td{background:var(--card)}
@@ -234,14 +232,14 @@ footer .logo{font-size:34px}
 
 <section class="strip band" style="padding-block:28px"><div class="wrap">
   <div><h3 data-t="s1h">いちばん人気のサイズ</h3><p><span class="num">5〜10cm</span></p></div>
-  <div><h3 data-t="s2h">ブラック＆グレー</h3><p data-t="s2p">カラーより約15%お得</p></div>
+  <div><h3 data-t="s2h">ブラック＆グレー</h3><p data-t="s2p">カラーより約15%低い料金</p></div>
   <div><h3 data-t="s3h">デポジット</h3><p><span class="num">¥10,000</span> <span data-t="s3p">（料金から差引）</span></p></div>
   <div><h3 data-t="s4h">アフターケア</h3><p data-t="p4">タッチアップ1回無料</p></div>
 </div></section>
 
 <section class="band" id="price"><div class="wrap">
   <h2 data-t="pH">サイズごとに料金が決まります</h2>
-  <p class="sub" data-t="pSub">ペット1匹あたりの基本料金です。</p>
+  <p class="sub" data-t="pSub">ペット1匹あたりの基本料金です。ブラック＆グレーはカラーより約15%低い料金です。</p>
   <div class="pricegrid">
     <div class="measure">
       <div class="mfig">
@@ -259,7 +257,7 @@ footer .logo{font-size:34px}
       <p data-t="pMeasure">顔だけなら横幅、全身なら高さ（長い方の辺）でサイズを測ります。</p>
     </div>
     <div class="tbl"><table>
-      <thead><tr><th data-t="tSize">サイズ</th><th data-t="tColor">カラー</th><th><span class="bg">Black &amp; Grey<i class="off">−15%</i></span></th><th>Paw Print</th></tr></thead>
+      <thead><tr><th data-t="tSize">サイズ</th><th data-t="tColor">カラー</th><th>Black &amp; Grey</th><th>Paw Print</th></tr></thead>
       <tbody id="ptable"></tbody>
     </table></div>
   </div>
@@ -396,11 +394,11 @@ cta:['InstagramのDMで相談する','Ask via Instagram DM','인스타그램 DM�
 cap:['左：お客様のペット写真 → 右：実際のタトゥー','Left: the client\'s photo → right: the finished tattoo','왼쪽: 고객님의 반려동물 사진 → 오른쪽: 실제 타투','左：顾客的宠物照片 → 右：实际纹身','左：顧客的寵物照片 → 右：實際刺青'],
 s1h:['いちばん人気のサイズ','Most popular size','가장 많이 선택하는 사이즈','最受欢迎的尺寸','最受歡迎的尺寸'],
 s2h:['ブラック＆グレー','Black & grey','블랙 앤 그레이','黑灰','黑灰'],
-s2p:['カラーより約15%お得','About 15% less than color','컬러보다 약 15% 할인','比彩色便宜约15%','比彩色便宜約15%'],
+s2p:['カラーより約15%低い料金','About 15% lower than color','컬러보다 약 15% 낮은 금액','比彩色低约15%','比彩色低約15%'],
 s3h:['デポジット','Deposit','예약금','定金','訂金'],
 s3p:['（料金から差引）','(deducted from price)','(시술비에서 차감)','（从费用中扣除）','（從費用中扣除）'],
 pH:['サイズごとに料金が決まります','Prices are set by size','사이즈에 따라 금액이 정해집니다','价格按尺寸决定','價格依尺寸決定'],
-pSub:['ペット1匹あたりの基本料金です。','Base price for one pet.','반려동물 1마리 기준 기본 금액입니다.','以下为一只宠物的基本价格。','以下為一隻寵物的基本價格。'],
+pSub:['ペット1匹あたりの基本料金です。ブラック＆グレーはカラーより約15%低い料金です。','Base price for one pet. Black & grey is about 15% lower than color.','반려동물 1마리 기준 기본 금액입니다. 블랙 앤 그레이는 컬러보다 약 15% 낮은 금액이에요.','以下为一只宠物的基本价格。黑灰比彩色低约15%。','以下為一隻寵物的基本價格。黑灰比彩色低約15%。'],
 pMeasure:['顔だけなら横幅、全身なら高さ（長い方の辺）でサイズを測ります。','Size is the longest side: width for a face, height for a full body.','얼굴만이면 가로 폭, 전신이면 높이(긴 쪽)로 사이즈를 잽니다.','只纹脸部量宽度，纹全身量高度（以较长的一边为准）。','只刺臉部量寬度，刺全身量高度（以較長的一邊為準）。'],
 tSize:['サイズ','Size','사이즈','尺寸','尺寸'],
 tColor:['カラー','Color','컬러','彩色','彩色'],
