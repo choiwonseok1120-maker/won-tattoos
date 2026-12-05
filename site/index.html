@@ -113,11 +113,14 @@ td.na{color:var(--grey)}
 .m3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .m3 img{aspect-ratio:1;object-fit:cover;border-radius:12px;width:100%}
 .alist{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:10px}
-.alist li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border-radius:12px;padding:10px 14px;font-size:14px}
+.alist li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;background:var(--card);border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.45}
+.alist small{display:block;font-size:12px;color:var(--mute)}
+.nw{white-space:nowrap}
 .alist b{color:var(--red);font-family:Outfit,sans-serif;white-space:nowrap}
 .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .opt{background:var(--card);border-radius:14px;overflow:hidden}
-.opt img{width:100%;aspect-ratio:2.08;object-fit:cover}
+.opt .pair{border-radius:14px 14px 0 0;box-shadow:none}
+.opt .pair img:first-child{object-fit:cover;padding:0;background:none}
 .opt p{margin:0;padding:8px 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}
 .opt p b{color:var(--red);font-family:Outfit,sans-serif;white-space:nowrap}
 .calc{background:var(--yel)}
@@ -177,7 +180,8 @@ footer .logo{font-size:34px}
 .ig{display:flex;flex-wrap:wrap;gap:10px}
 .small{font-size:13px;color:var(--mute)}
 @media(max-width:900px){.hgrid,.pricegrid,.cgrid,.mgrid,.dep{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.result{position:static}.hero{background:linear-gradient(160deg,var(--yel) 0 55%,var(--bg) 55%)}.iggrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:600px){.links{display:none}.ex{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr)}.m3{gap:6px}.pairs{gap:8px}th,td{padding:10px 6px}td{font-size:16px}th{font-size:13px}.steps{grid-template-columns:minmax(0,1fr)}.hgrid{display:flex;flex-direction:column-reverse}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.dot{width:40px;height:40px;font-size:13px}}
+@media(max-width:900px){.opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.links{display:none}.ex{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr);gap:12px}.m3{gap:6px}.pairs{gap:8px}th,td{padding:10px 6px}td{font-size:16px}th{font-size:13px}.steps{grid-template-columns:minmax(0,1fr)}.hgrid{display:flex;flex-direction:column-reverse}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.dot{width:40px;height:40px;font-size:13px}}
 @media(prefers-reduced-motion:no-preference){.total{transition:color .2s}.total.flash{color:#fff38d}}
 </style>
 </head>
@@ -274,7 +278,6 @@ footer .logo{font-size:34px}
         <div class="chain"><span class="dot">100%</span><span class="plus">+</span><span class="dot r">70%</span><span class="plus">+</span><span class="dot r">50%</span><span class="plus">+</span><span class="dot r">50%</span><span class="plus">…</span></div></div>
       <div><h3 data-t="mPaw">肉球</h3>
         <div class="chain"><span class="dot">100%</span><span class="plus">+</span><span class="dot r">50%</span><span class="plus">+</span><span class="dot r">30%</span><span class="plus">+</span><span class="dot r">30%</span><span class="plus">…</span></div></div>
-      <p data-t="mEx">例：カラー 〜7cm を3匹 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800</p>
     </div>
     <div class="m3">
       <img src="img/multi-1.jpg" alt="Two dogs tattoo" loading="lazy">
@@ -407,7 +410,6 @@ mSub:['1日最大6匹（6つ）まで施術できます。2匹目は通常料金
  '每天最多可刺6隻（6個）。第2隻為原價的70%，第3隻起一律50%。'],
 mPort:['顔・全身','Face / full body','얼굴·전신','脸部・全身','臉部・全身'],
 mPaw:['肉球','Paw print','발바닥','爪印','爪印'],
-mEx:['例：カラー 〜7cm を3匹 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800','Example: 3 pets in color, up to 7cm → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800','예: 컬러 ~7cm 3마리 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800','例：彩色 ~7cm 3只 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800','例：彩色 ~7cm 3隻 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800'],
 oH:['追加デザインは少額でOK','Add-ons for a small fee','추가 디자인은 소액만 추가됩니다','追加设计只需少量费用','追加設計只需少量費用'],
 oSub:['名前・小さなワンポイント・花や背景、王冠などのデザインを組み合わせられます。デザインの大きさによって料金が変わります。',
  'Add a name, a small motif, or designs such as flowers, backgrounds or a crown. The fee depends on the size of the added design.',
@@ -489,8 +491,8 @@ const renderLabels=()=>{
   $('addons').innerHTML=ADD.map((a,i)=>`<label><input type="checkbox" id="${a.id}"${checked[i]?' checked':''}><span>${tr(a.k)}</span><em>+${rng(a.min,a.max)}</em></label>`).join('');
   const dv=f.dc?f.dc.value:'0';
   $('deco').innerHTML=DECO.map((d,i)=>`<label><input type="radio" name="dc" id="dc${i}" value="${d.v}"${String(d.v)===dv?' checked':''}><span>${tr(d.k)}${d.v?' <b class="num">+'+yen(d.v)+'</b>':''}</span></label>`).join('');
-  $('alist').innerHTML=ADD.map(a=>`<li><span>${tr(a.k)}</span><b>+${rng(a.min,a.max)}</b></li>`).join('')+`<li><span>${tr('aDeco')}</span><b>+¥15,000 / 20,000 / 25,000</b></li>`;
-  $('opts').innerHTML=OPTS.map(o=>`<div class="opt"><img src="img/${o[0]}.jpg" alt="${tr(o[1])}" loading="lazy"><p><span>${tr(o[1])}</span><b>+ ${o[2]}</b></p></div>`).join('');
+  $('alist').innerHTML=ADD.map(a=>`<li><span>${tr(a.k)}</span><b>+${rng(a.min,a.max)}</b></li>`).join('')+`<li><span>${tr('aDeco')}<small><span class="nw">${tr('sm')} ¥15,000</span> · <span class="nw">${tr('md')} ¥20,000</span> · <span class="nw">${tr('lg')} ¥25,000</span></small></span><b>+¥15,000〜25,000</b></li>`;
+  $('opts').innerHTML=OPTS.map(o=>`<div class="opt"><div class="pair"><img src="img/${o[0]}-a.jpg" alt="" loading="lazy"><img src="img/${o[0]}-b.jpg" alt="${tr(o[1])}" loading="lazy"></div><p><span>${tr(o[1])}</span><b>+ ${o[2]}</b></p></div>`).join('');
 };
 const calc=()=>{
   const st=f.st.value;
