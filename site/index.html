@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Won Tattoos 料金</title>
+<meta name="description" content="東京・新御徒町のペットタトゥー専門アーティスト Won の料金案内">
+<meta property="og:title" content="Won Tattoos | ペットタトゥー料金案内">
+<meta property="og:description" content="東京・新御徒町のペットタトゥー専門アーティスト Won。サイズ別料金と見積もりシミュレーター。">
+<meta property="og:image" content="https://choiwonseok1120-maker.github.io/won-tattoos/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-occasion: warm, clear, a small studio's price card
+   IDEA the artist's own flyer — yellow diagonal field, huge olive "won", pet photo beside its tattoo
+   PICTURE pet photo → finished tattoo pairs under the logotype, with a moving ribbon of real tattoos
+   COLOUR white ground, flyer yellow field, olive ink #6f6a2c, red #d8231b for add-on prices
+   TYPE Outfit for logotype and figures + Noto Sans JP / KR / SC / TC for text
+   LAYOUT laptop: logo across, intro beside pairs, photo ribbon; phone: logo, pairs, intro, then price bands */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141309);--ink:light-dark(#1c1b16,#f3f1e4);--mute:light-dark(#5d5b50,#b9b6a3);
+--yel:light-dark(#fff38d,#3b3712);--olive:light-dark(#6f6a2c,#d9d27c);--grey:light-dark(#9a9a9a,#8a887c);
+--red:light-dark(#d8231b,#ff6b5e);--card:light-dark(#f4f3ee,#1f1e14);--line:light-dark(#dedcd2,#38362a);--blk:light-dark(#111,#f3f1e4);--onblk:light-dark(#fff,#141309)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+html[data-lang=ko] body{font-family:"Noto Sans KR","Noto Sans JP",system-ui,sans-serif}
+html[data-lang=zh] body{font-family:"Noto Sans SC","Noto Sans JP",system-ui,sans-serif}
+html[data-lang=tw] body{font-family:"Noto Sans TC","Noto Sans JP",system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(32px,4vw,56px);padding-inline:max(5vw,16px)}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.2;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 22px;max-width:46em}
+.num{font-family:Outfit,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10px max(5vw,16px)}
+.logo{font:700 22px/1 Outfit,sans-serif;color:var(--olive);text-decoration:none;margin-right:auto}
+.logo span{color:var(--grey);font-weight:400}
+.links{display:flex;gap:16px;font-size:14px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:8px 0}
+.links a:hover{color:var(--olive)}
+.lang{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.lang button{font:600 13px "Noto Sans JP",sans-serif;border:0;background:none;color:var(--ink);padding:6px 10px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--blk);color:var(--onblk)}
+.hero{background:linear-gradient(135deg,var(--yel) 0 58%,var(--bg) 58%)}
+.mark{font-family:Outfit,sans-serif;line-height:.8;margin:0;position:relative;padding-bottom:.1em}
+.mark b{display:block;font-weight:700;font-size:clamp(92px,17vw,220px);color:var(--olive);letter-spacing:-.04em;opacity:.92}
+.mark i{position:absolute;left:clamp(124px,23vw,300px);bottom:.05em;font-style:normal;font-weight:400;font-size:clamp(44px,8.4vw,114px);color:var(--grey);opacity:.85;mix-blend-mode:multiply}
+:root[data-theme=dark] .mark i{mix-blend-mode:normal}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(16px,3vw,36px)}
+.intro p{margin:0 0 12px;font-size:15px}
+.intro .lead{font-size:clamp(18px,1.8vw,21px);font-weight:700;line-height:1.45}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 22px;padding:0;list-style:none}
+.facts li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--blk);color:var(--onblk);text-decoration:none;font-weight:700;font-size:14px}
+.btn:hover{opacity:.85}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--olive);outline-offset:2px}
+.btn.ghost{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:600px;margin-left:auto}
+.pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:var(--bg);border-radius:14px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 6px 18px rgb(0 0 0/.06);position:relative}
+.pair img{aspect-ratio:1;object-fit:cover;width:100%}
+.pair img:first-child{object-fit:contain;background:#fff;padding:6px}
+.pair::after{content:"→";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:700}
+.cap{font-size:13px;color:var(--mute);margin-top:10px}
+/* photo ribbon */
+.ribbon{overflow:hidden;background:var(--bg);padding-block:18px}
+.track{display:flex;gap:12px;width:max-content}
+.track img{width:clamp(110px,13vw,160px);aspect-ratio:1;object-fit:cover;border-radius:14px;flex:none}
+@media(prefers-reduced-motion:no-preference){.track{animation:slide 60s linear infinite}.ribbon:hover .track{animation-play-state:paused}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ribbon{overflow-x:auto}}
+.strip{background:var(--blk);color:var(--onblk)}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:18px 32px}
+.strip h3{margin:0 0 2px;font-size:13px;font-weight:500;opacity:.7}
+.strip p{margin:0;font-size:16px;font-weight:700;line-height:1.4}
+.pricegrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);align-items:start}
+.measure{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.measure img{width:100%;height:auto}
+.measure p{margin:12px 0 0;font-size:14px;color:#5d5b50}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:10px 10px;text-align:right;border-bottom:1px solid var(--line)}
+th{font-size:14px;vertical-align:bottom}
+th small{display:block;font-weight:400;color:var(--red);font-size:13px}
+td:first-child,th:first-child{text-align:left}
+td{font:500 17px Outfit,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:hover td{background:var(--card)}
+td.na{color:var(--grey)}
+.ex{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+.ex figure{margin:0}
+.ex img{aspect-ratio:1;object-fit:cover;border-radius:10px;width:100%}
+.ex figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,3vw,40px);align-items:center}
+.rule{display:grid;gap:18px}
+.rule h3{margin:0 0 8px;font-size:15px}
+.chain{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.dot{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#f0a22e;color:#fff;font:700 12px Outfit,sans-serif;flex:none}
+.dot.r{background:var(--red)}
+.plus{color:var(--red);font:700 18px Outfit,sans-serif}
+.rule p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.m3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.m3 img{aspect-ratio:1;object-fit:cover;border-radius:12px;width:100%}
+.alist{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:10px}
+.alist li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border-radius:12px;padding:10px 14px;font-size:14px}
+.alist b{color:var(--red);font-family:Outfit,sans-serif;white-space:nowrap}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.opt{background:var(--card);border-radius:14px;overflow:hidden}
+.opt img{width:100%;aspect-ratio:2.08;object-fit:cover}
+.opt p{margin:0;padding:8px 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}
+.opt p b{color:var(--red);font-family:Outfit,sans-serif;white-space:nowrap}
+.calc{background:var(--yel)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.panel{background:var(--bg);border-radius:18px;padding:clamp(18px,2.5vw,28px)}
+fieldset{border:0;margin:0 0 18px;padding:0}
+legend{font-weight:700;margin-bottom:6px;font-size:14px}
+.hint{font-size:13px;color:var(--mute);margin:-4px 0 8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0}
+.seg label>span{display:inline-flex;align-items:center;gap:6px;min-height:42px;min-width:44px;justify-content:center;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;font-size:14px;background:var(--bg)}
+.seg input:checked+span{background:var(--blk);color:var(--onblk);border-color:var(--blk)}
+.seg input:focus-visible+span{outline:3px solid var(--olive);outline-offset:2px}
+.seg input:disabled+span{opacity:.35;cursor:not-allowed}
+.chk{display:grid;gap:8px}
+.chk label{display:flex;align-items:center;gap:10px;min-height:42px;padding:0 12px;font-size:14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--blk);flex:none}
+.chk em{font-style:normal;margin-left:auto;color:var(--red);white-space:nowrap;font-family:Outfit,sans-serif;font-weight:600}
+.result{position:sticky;top:84px;background:var(--blk);color:var(--onblk);border-radius:18px;padding:clamp(20px,3vw,32px)}
+.result h3{margin:0;font-size:15px;font-weight:500;opacity:.75}
+.total{font:700 clamp(34px,4.2vw,48px)/1.05 Outfit,sans-serif;letter-spacing:-.02em;margin:6px 0 16px;white-space:nowrap}
+.total small{font-size:.45em;font-weight:400;opacity:.8}
+.rows{list-style:none;margin:0 0 16px;padding:0;font-size:14px}
+.rows li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid color-mix(in srgb,var(--onblk) 18%,transparent)}
+.rows li b{font-family:Outfit,sans-serif;white-space:nowrap}
+.note{font-size:13px;opacity:.75;margin:0}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{background:var(--bg);border-radius:14px;padding:18px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--olive);color:var(--bg);font:700 17px Outfit,sans-serif;margin-bottom:10px}
+.steps h3{margin:0 0 4px;font-size:16px}
+.steps p{margin:0;font-size:14px;color:var(--mute)}
+.dep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:36px}
+.depbox{background:#6fb8dc;color:#fff;border-radius:18px;padding:20px 24px}
+.depbox .num{font-size:clamp(34px,4.4vw,48px);font-weight:700;line-height:1.05;display:block}
+.depbox p{margin:8px 0 0}
+.pay{display:grid;gap:10px;margin:0 0 16px}
+.pay div{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--bg);border-radius:12px;padding:10px 14px}
+.pay img{width:36px;height:36px;border-radius:8px;object-fit:contain;flex:none}
+.pay .pn{font-weight:700;font-size:15px;min-width:5.5em}
+.pay .pid{font-size:13px;color:var(--mute)}
+.pay b{font:700 18px Outfit,sans-serif;margin-right:auto}
+.copy{font:600 13px Outfit,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}
+.warn{border:2px solid #4b8fd6;border-radius:14px;padding:12px 16px;font-size:14px;background:var(--bg)}
+.warn ul{margin:6px 0 0;padding-left:1.2em}
+/* instagram grid */
+.ighead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:24px}
+.ighead .sub{margin:0}
+.iggrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.iggrid a{display:block;position:relative;overflow:hidden;border-radius:10px}
+.iggrid a:first-child{grid-column:span 2;grid-row:span 2}
+.iggrid img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;transition:transform .4s}
+.iggrid a:hover img{transform:scale(1.05)}
+footer{background:var(--yel)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer .logo{font-size:34px}
+.ig{display:flex;flex-wrap:wrap;gap:10px}
+.small{font-size:13px;color:var(--mute)}
+@media(max-width:900px){.hgrid,.pricegrid,.cgrid,.mgrid,.dep{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.result{position:static}.hero{background:linear-gradient(160deg,var(--yel) 0 55%,var(--bg) 55%)}.iggrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.links{display:none}.ex{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr)}.m3{gap:6px}.pairs{gap:8px}th,td{padding:10px 6px}td{font-size:16px}th{font-size:13px}.steps{grid-template-columns:minmax(0,1fr)}.hgrid{display:flex;flex-direction:column-reverse}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.dot{width:40px;height:40px;font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.total{transition:color .2s}.total.flash{color:#fff38d}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">won<span>tattoos</span></a>
+  <div class="links">
+    <a href="#price" data-t="navPrice">料金表</a>
+    <a href="#options" data-t="navAdd">追加デザイン</a>
+    <a href="#calc" data-t="navCalc">見積もり</a>
+    <a href="#booking" data-t="navBook">ご予約</a>
+    <a href="#works" data-t="navWorks">作品</a>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="ja" aria-pressed="true">日本語</button>
+    <button type="button" data-l="en" aria-pressed="false">EN</button>
+    <button type="button" data-l="ko" aria-pressed="false">한국어</button>
+    <button type="button" data-l="zh" aria-pressed="false">简体</button>
+    <button type="button" data-l="tw" aria-pressed="false">繁體</button>
+  </div>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+  <h1 class="mark" aria-label="won tattoos"><b>won</b><i>tattoos</i></h1>
+  <div class="hgrid">
+    <div class="intro">
+      <p class="lead" data-t="lead">大切なペットとの思い出を、<br>特別なアートとして。</p>
+      <p data-t="intro">ペットタトゥーを専門にしているアーティストのWonです。15年以上の経験があり、世界7カ国以上で活動してきました。現在は東京を拠点に活動しています。</p>
+      <ul class="facts">
+        <li data-t="f1">新御徒町駅</li><li data-t="f2">毎日 10:00〜</li><li data-t="f3">8月までご予約受付中</li>
+      </ul>
+      <a class="btn" href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener" data-t="cta">InstagramのDMで相談する</a>
+    </div>
+    <div>
+      <div class="pairs">
+        <div class="pair"><img src="img/corgi-photo.jpg" alt="Corgi photo"><img src="img/corgi-tattoo.jpg" alt="Corgi tattoo"></div>
+        <div class="pair"><img src="img/collie-photo.jpg" alt="Border collie photo"><img src="img/collie-tattoo.jpg" alt="Border collie tattoo"></div>
+        <div class="pair"><img src="img/ragdoll-photo.jpg" alt="Cat photo"><img src="img/ragdoll-tattoo.jpg" alt="Cat tattoo"></div>
+        <div class="pair"><img src="img/tabby-photo.jpg" alt="Tabby cat photo"><img src="img/tabby-tattoo.jpg" alt="Tabby cat tattoo"></div>
+      </div>
+      <p class="cap" data-t="cap">左：お客様のペット写真 → 右：実際のタトゥー</p>
+    </div>
+  </div>
+</div></header>
+
+<div class="ribbon" aria-label="Tattoo works"><div class="track" id="track"></div></div>
+
+<section class="strip band" style="padding-block:28px"><div class="wrap">
+  <div><h3 data-t="s1h">いちばん人気のサイズ</h3><p><span class="num">5〜10cm</span></p></div>
+  <div><h3 data-t="s2h">ブラック＆グレー</h3><p data-t="s2p">カラーより約15%お得</p></div>
+  <div><h3 data-t="s3h">デポジット</h3><p><span class="num">¥10,000</span> <span data-t="s3p">（料金から差引）</span></p></div>
+</div></section>
+
+<section class="band" id="price"><div class="wrap">
+  <h2 data-t="pH">サイズごとに料金が決まります</h2>
+  <p class="sub" data-t="pSub">ペット1匹あたりの基本料金です。</p>
+  <div class="pricegrid">
+    <div class="measure">
+      <img src="img/measure.jpg" alt="Length: face width, or full-body height" width="418" height="217">
+      <p data-t="pMeasure">顔だけなら横幅、全身なら高さ（長い方の辺）でサイズを測ります。</p>
+    </div>
+    <div class="tbl"><table>
+      <thead><tr><th data-t="tSize">サイズ</th><th data-t="tColor">カラー</th><th>Black &amp; Grey<small>−15%</small></th><th>Paw Print</th></tr></thead>
+      <tbody id="ptable"></tbody>
+    </table></div>
+  </div>
+  <div class="ex">
+    <figure><img src="img/ex-cat.jpg" alt="Colour cat tattoo" loading="lazy"><figcaption data-t="tColor">カラー</figcaption></figure>
+    <figure><img src="img/ex-chipmunk.jpg" alt="Colour chipmunk tattoo" loading="lazy"><figcaption data-t="tColor">カラー</figcaption></figure>
+    <figure><img src="img/ex-doberman.jpg" alt="Black and grey dog tattoo" loading="lazy"><figcaption>Black &amp; Grey</figcaption></figure>
+    <figure><img src="img/ex-paw.jpg" alt="Paw print tattoo" loading="lazy"><figcaption>Paw Print</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="multi" style="padding-top:0"><div class="wrap">
+  <h2 data-t="mH">2匹目からはお得に追加できます</h2>
+  <p class="sub" data-t="mSub">1日最大6匹（6つ）まで施術できます。2匹目は通常料金の70%、3匹目以降はずっと50%で追加できます。</p>
+  <div class="mgrid">
+    <div class="rule">
+      <div><h3 data-t="mPort">顔・全身</h3>
+        <div class="chain"><span class="dot">100%</span><span class="plus">+</span><span class="dot r">70%</span><span class="plus">+</span><span class="dot r">50%</span><span class="plus">+</span><span class="dot r">50%</span><span class="plus">…</span></div></div>
+      <div><h3 data-t="mPaw">肉球</h3>
+        <div class="chain"><span class="dot">100%</span><span class="plus">+</span><span class="dot r">50%</span><span class="plus">+</span><span class="dot r">30%</span><span class="plus">+</span><span class="dot r">30%</span><span class="plus">…</span></div></div>
+      <p data-t="mEx">例：カラー 〜7cm を3匹 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800</p>
+    </div>
+    <div class="m3">
+      <img src="img/multi-1.jpg" alt="Two dogs tattoo" loading="lazy">
+      <img src="img/multi-2.jpg" alt="Two cats tattoo" loading="lazy">
+      <img src="img/multi-3.jpg" alt="Two dogs tattoo with names" loading="lazy">
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="options" style="padding-top:0"><div class="wrap">
+  <h2 data-t="oH">追加デザインは少額でOK</h2>
+  <p class="sub" data-t="oSub">名前・小さなワンポイント・花や背景、王冠などのデザインを組み合わせられます。デザインの大きさによって料金が変わります。</p>
+  <ul class="alist" id="alist"></ul>
+  <div class="opts" id="opts"></div>
+</div></section>
+
+<section class="calc band" id="calc"><div class="wrap">
+  <h2 data-t="cH">見積もりしてみる</h2>
+  <p class="sub" data-t="cSub">ここまでの料金をもとに、選ぶだけで目安の料金がわかります。</p>
+  <div class="cgrid">
+    <form class="panel" id="cf">
+      <fieldset><legend data-t="lStyle">スタイル</legend><div class="seg">
+        <label><input type="radio" name="st" id="st-color" value="color" checked><span data-t="tColor">カラー</span></label>
+        <label><input type="radio" name="st" id="st-bg" value="bg"><span>Black &amp; Grey</span></label>
+        <label><input type="radio" name="st" id="st-paw" value="paw"><span>Paw Print</span></label>
+      </div></fieldset>
+      <fieldset><legend data-t="lSize">サイズ（長い方の辺）</legend><div class="seg" id="sizes"></div></fieldset>
+      <fieldset><legend data-t="lPets">ペットの数（1日6匹まで）</legend><div class="seg" id="pets"></div></fieldset>
+      <fieldset><legend data-t="lAdd">文字・ワンポイント</legend><div class="chk" id="addons"></div></fieldset>
+      <fieldset style="margin:0"><legend data-t="lDeco">デザイン追加（花・背景・王冠など）</legend>
+        <p class="hint" data-t="lDecoHint">追加するデザインの大きさを選んでください。</p>
+        <div class="seg" id="deco"></div></fieldset>
+    </form>
+    <div class="result" aria-live="polite">
+      <h3 data-t="rH">目安の料金</h3>
+      <div class="total" id="tot"></div>
+      <ul class="rows" id="rows"></ul>
+      <p class="note" data-t="rNote">あくまで目安です。正確な料金はデザイン確認後にご案内します。</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="booking" style="background:var(--card)"><div class="wrap">
+  <h2 data-t="bH">ご予約の流れ</h2>
+  <p class="sub" data-t="bSub">InstagramのDMからご連絡ください。</p>
+  <ol class="steps">
+    <li><h3 data-t="b1h">写真を送る</h3><p data-t="b1p">ペットの写真と、ご希望の日時を2つほどお送りください。</p></li>
+    <li><h3 data-t="b2h">デザイン確認</h3><p data-t="b2p">写真をもとにリファレンスデザインを作成してお送りします。</p></li>
+    <li><h3 data-t="b3h">デポジット</h3><p data-t="b3p">¥10,000をお支払いいただき、ご予約確定です。</p></li>
+    <li><h3 data-t="b4h">施術当日</h3><p data-t="b4p">料金からデポジットを差し引いた残額をお支払いください。</p></li>
+  </ol>
+  <div class="dep">
+    <div>
+      <div class="depbox"><span data-t="s3h">デポジット</span><span class="num">¥10,000</span>
+        <p data-t="dP">タトゥー料金から差し引かれます。ご予約申込み後48時間以内であれば全額返金可能です。</p></div>
+      <p class="small" style="margin-top:12px" data-t="dEx">例：最終料金30,000円 → 30,000円 − 10,000円 ＝ 20,000円（施術当日お支払い）</p>
+    </div>
+    <div>
+      <div class="pay">
+        <div><img src="img/paypay.png" alt=""><span class="pn">PayPay</span><span class="pid">ID</span><b>coi1120</b><button class="copy" type="button" data-c="coi1120">Copy</button></div>
+        <div><img src="img/paypal.png" alt=""><span class="pn">PayPal</span><span class="pid">ID</span><b>coi1120</b><button class="copy" type="button" data-c="coi1120">Copy</button></div>
+      </div>
+      <div class="warn"><b data-t="wH">ご入金後、必ず以下のどちらかをお送りください</b>
+        <ul><li data-t="w1">送金完了画面のスクリーンショット</li><li data-t="w2">送金メッセージにInstagram IDを記載</li></ul>
+        <p class="small" style="margin:8px 0 0" data-t="w3">連絡がない場合、どなたのご予約金か確認できません。</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="works"><div class="wrap">
+  <div class="ighead">
+    <div><h2 data-t="gH">作品ギャラリー</h2><p class="sub" data-t="gSub">その他の作品はInstagramでご覧いただけます。</p></div>
+    <a class="btn" href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener"><span class="num">@wontattoos</span>&nbsp;<span data-t="gBtn">をフォロー</span></a>
+  </div>
+  <div class="iggrid" id="iggrid"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><a class="logo" href="#top">won<span>tattoos</span></a>
+    <p class="small" style="margin:6px 0 0" data-t="foot">東京・新御徒町駅 ／ 毎日10:00〜（終了時間は当日の施術により変動）</p></div>
+  <div class="ig">
+    <a class="btn" href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">@wontattoos</a>
+    <a class="btn ghost" href="https://www.instagram.com/tattooist_won/" target="_blank" rel="noopener">@tattooist_won</a>
+  </div>
+</div></footer>
+
+<script>
+{
+const LANGS=['ja','en','ko','zh','tw'];
+// [ja, en, ko, zh-Hans, zh-Hant]
+const T={
+navPrice:['料金表','Prices','가격표','价格表','價目表'],
+navAdd:['追加デザイン','Add-ons','추가 디자인','追加设计','追加設計'],
+navCalc:['見積もり','Estimate','견적','估价','估價'],
+navBook:['ご予約','Booking','예약','预约','預約'],
+navWorks:['作品','Works','작품','作品','作品'],
+lead:['大切なペットとの思い出を、<br>特別なアートとして。','Your pet\'s memory,<br>made into lasting art.','소중한 반려동물과의 추억을<br>특별한 아트로 남겨 드립니다.','把与爱宠的珍贵回忆，<br>化作独一无二的艺术。','把與愛寵的珍貴回憶，<br>化作獨一無二的藝術。'],
+intro:['ペットタトゥーを専門にしているアーティストのWonです。15年以上の経験があり、世界7カ国以上で活動してきました。現在は東京を拠点に活動しています。',
+ 'I\'m Won, an artist specialising in pet portrait tattoos. With over 15 years of experience across more than 7 countries, I now work from Tokyo.',
+ '반려동물 타투를 전문으로 하는 아티스트 Won입니다. 15년 이상의 경력으로 세계 7개국 이상에서 활동해 왔으며, 현재는 도쿄를 거점으로 활동하고 있습니다.',
+ '我是专注于宠物纹身的艺术家 Won。拥有15年以上经验，曾在全球7个以上国家工作，现以东京为据点。',
+ '我是專注於寵物刺青的藝術家 Won。擁有15年以上經驗，曾在全球7個以上國家工作，現以東京為據點。'],
+f1:['新御徒町駅','Shin-Okachimachi Sta.','신오카치마치역','新御徒町站','新御徒町站'],
+f2:['毎日 10:00〜','Daily from 10:00','매일 오전 10시~','每天 10:00 起','每天 10:00 起'],
+f3:['8月までご予約受付中','Booking through August','8월까지 예약 접수 중','可预约至8月','可預約至8月'],
+cta:['InstagramのDMで相談する','Ask via Instagram DM','인스타그램 DM으로 상담하기','通过 Instagram 私信咨询','透過 Instagram 私訊諮詢'],
+cap:['左：お客様のペット写真 → 右：実際のタトゥー','Left: the client\'s photo → right: the finished tattoo','왼쪽: 고객님의 반려동물 사진 → 오른쪽: 실제 타투','左：顾客的宠物照片 → 右：实际纹身','左：顧客的寵物照片 → 右：實際刺青'],
+s1h:['いちばん人気のサイズ','Most popular size','가장 많이 선택하는 사이즈','最受欢迎的尺寸','最受歡迎的尺寸'],
+s2h:['ブラック＆グレー','Black & grey','블랙 앤 그레이','黑灰','黑灰'],
+s2p:['カラーより約15%お得','About 15% less than colour','컬러보다 약 15% 할인','比彩色便宜约15%','比彩色便宜約15%'],
+s3h:['デポジット','Deposit','예약금','定金','訂金'],
+s3p:['（料金から差引）','(deducted from price)','(시술비에서 차감)','（从费用中扣除）','（從費用中扣除）'],
+pH:['サイズごとに料金が決まります','Prices are set by size','사이즈에 따라 금액이 정해집니다','价格按尺寸决定','價格依尺寸決定'],
+pSub:['ペット1匹あたりの基本料金です。','Base price for one pet.','반려동물 1마리 기준 기본 금액입니다.','以下为一只宠物的基本价格。','以下為一隻寵物的基本價格。'],
+pMeasure:['顔だけなら横幅、全身なら高さ（長い方の辺）でサイズを測ります。','Size is the longest side: width for a face, height for a full body.','얼굴만이면 가로 폭, 전신이면 높이(긴 쪽)로 사이즈를 잽니다.','只纹脸部量宽度，纹全身量高度（以较长的一边为准）。','只刺臉部量寬度，刺全身量高度（以較長的一邊為準）。'],
+tSize:['サイズ','Size','사이즈','尺寸','尺寸'],
+tColor:['カラー','Colour','컬러','彩色','彩色'],
+mH:['2匹目からはお得に追加できます','Each additional pet costs less','두 번째 아이부터는 더 낮은 금액으로 추가돼요','第二只起优惠追加','第二隻起優惠追加'],
+mSub:['1日最大6匹（6つ）まで施術できます。2匹目は通常料金の70%、3匹目以降はずっと50%で追加できます。',
+ 'Up to 6 pets (6 tattoos) per day. The 2nd is 70% of the regular price, and every one from the 3rd is 50%.',
+ '하루 최대 6마리(6개)까지 시술 가능합니다. 두 번째는 기본 금액의 70%, 세 번째부터는 계속 50%로 추가됩니다.',
+ '每天最多可纹6只（6个）。第2只为原价的70%，第3只起一律50%。',
+ '每天最多可刺6隻（6個）。第2隻為原價的70%，第3隻起一律50%。'],
+mPort:['顔・全身','Face / full body','얼굴·전신','脸部・全身','臉部・全身'],
+mPaw:['肉球','Paw print','발바닥','爪印','爪印'],
+mEx:['例：カラー 〜7cm を3匹 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800','Example: 3 pets in colour, up to 7cm → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800','예: 컬러 ~7cm 3마리 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800','例：彩色 ~7cm 3只 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800','例：彩色 ~7cm 3隻 → ¥74,000 + ¥51,800 + ¥37,000 = ¥162,800'],
+oH:['追加デザインは少額でOK','Add-ons for a small fee','추가 디자인은 소액만 추가됩니다','追加设计只需少量费用','追加設計只需少量費用'],
+oSub:['名前・小さなワンポイント・花や背景、王冠などのデザインを組み合わせられます。デザインの大きさによって料金が変わります。',
+ 'Add a name, a small motif, or designs such as flowers, backgrounds or a crown. The fee depends on the size of the added design.',
+ '이름, 작은 포인트, 꽃·배경·왕관 같은 디자인을 함께 넣을 수 있습니다. 추가 디자인의 크기에 따라 금액이 달라집니다.',
+ '可搭配名字、小图案，或花朵、背景、皇冠等设计。费用依追加设计的大小而定。',
+ '可搭配名字、小圖案，或花朵、背景、皇冠等設計。費用依追加設計的大小而定。'],
+cH:['見積もりしてみる','Try an estimate','견적 계산해 보기','试算一下','試算一下'],
+cSub:['ここまでの料金をもとに、選ぶだけで目安の料金がわかります。','Based on the prices above, pick your options to see an estimate.','위 가격을 바탕으로, 선택만 하면 예상 금액을 알 수 있어요.','根据以上价格，选择即可看到参考费用。','根據以上價格，選擇即可看到參考費用。'],
+lStyle:['スタイル','Style','스타일','风格','風格'],
+lSize:['サイズ（長い方の辺）','Size (longest side)','사이즈 (긴 쪽)','尺寸（较长的一边）','尺寸（較長的一邊）'],
+lPets:['ペットの数（1日6匹まで）','Number of pets (up to 6 a day)','반려동물 수 (하루 6마리까지)','宠物数量（每天最多6只）','寵物數量（每天最多6隻）'],
+lAdd:['文字・ワンポイント','Text & small motifs','문자·작은 포인트','文字・小图案','文字・小圖案'],
+lDeco:['デザイン追加（花・背景・王冠など）','Added design (flowers, background, crown…)','디자인 추가 (꽃·배경·왕관 등)','追加设计（花朵・背景・皇冠等）','追加設計（花朵・背景・皇冠等）'],
+lDecoHint:['追加するデザインの大きさを選んでください。','Choose the size of the added design.','추가할 디자인의 크기를 선택해 주세요.','请选择追加设计的大小。','請選擇追加設計的大小。'],
+rH:['目安の料金','Estimated price','예상 금액','参考费用','參考費用'],
+rNote:['あくまで目安です。正確な料金はデザイン確認後にご案内します。','This is a guide only. The final price is confirmed after the design consultation.','어디까지나 예상 금액입니다. 정확한 금액은 디자인 상담 후 안내드립니다.','仅供参考。准确费用将在确认设计后告知。','僅供參考。準確費用將在確認設計後告知。'],
+rBase:['基本料金','Base price','기본 금액','基本价格','基本價格'],
+rText:['文字・ワンポイント','Text & motifs','문자·포인트','文字・小图案','文字・小圖案'],
+rDeco:['デザイン追加','Added design','디자인 추가','追加设计','追加設計'],
+rDep:['デポジット（予約時）','Deposit (at booking)','예약금 (예약 시)','定金（预约时）','訂金（預約時）'],
+rDay:['当日のお支払い','Pay on the day','당일 결제','当天支付','當天支付'],
+none:['なし','None','없음','无','無'],
+sm:['小','Small','작게','小','小'],md:['中','Medium','중간','中','中'],lg:['大','Large','크게','大','大'],
+aShort:['短い文字（名前など）','Short text (name)','짧은 문자 (이름 등)','短文字（名字等）','短文字（名字等）'],
+aLong:['長い文字（名前＋日付など）','Long text (name + date)','긴 문자 (이름+날짜 등)','长文字（名字+日期等）','長文字（名字+日期等）'],
+aSmall:['小さな肉球・小さなワンポイント','Small paw print or small motif','작은 발자국·작은 포인트 디자인','小爪印・小图案','小爪印・小圖案'],
+aDeco:['デザイン追加（花・背景・王冠など）','Added design (flowers, background, crown…)','디자인 추가 (꽃·배경·왕관 등)','追加设计（花朵・背景・皇冠等）','追加設計（花朵・背景・皇冠等）'],
+oShort:['短い文字','Short text','짧은 문자','短文字','短文字'],
+oLong:['長い文字','Long text','긴 문자','长文字','長文字'],
+oDecoS:['デザイン追加（小）','Added design (small)','디자인 추가 (작게)','追加设计（小）','追加設計（小）'],
+oCrown:['デザイン追加（小）・王冠','Added design (small): crown','디자인 추가 (작게)·왕관','追加设计（小）・皇冠','追加設計（小）・皇冠'],
+oDecoM:['デザイン追加（中）','Added design (medium)','디자인 추가 (중간)','追加设计（中）','追加設計（中）'],
+oDecoL:['デザイン追加（大）','Added design (large)','디자인 추가 (크게)','追加设计（大）','追加設計（大）'],
+bH:['ご予約の流れ','How to book','예약 방법','预约流程','預約流程'],
+bSub:['InstagramのDMからご連絡ください。','Message me on Instagram.','인스타그램 DM으로 연락 주세요.','请通过 Instagram 私信联系。','請透過 Instagram 私訊聯繫。'],
+b1h:['写真を送る','Send photos','사진 보내기','发送照片','傳送照片'],
+b1p:['ペットの写真と、ご希望の日時を2つほどお送りください。','Send your pet\'s photos and two preferred dates and times.','반려동물 사진과 희망 날짜·시간을 2가지 정도 알려주세요.','请发送宠物照片，以及两个希望的日期和时间。','請傳送寵物照片，以及兩個希望的日期和時間。'],
+b2h:['デザイン確認','Reference design','디자인 확인','确认设计','確認設計'],
+b2p:['写真をもとにリファレンスデザインを作成してお送りします。','I make a reference design from your photos and send it to you.','사진을 바탕으로 레퍼런스 디자인을 제작해 보내드립니다.','我会根据照片制作参考设计并发给您。','我會根據照片製作參考設計並傳給您。'],
+b3h:['デポジット','Deposit','예약금','定金','訂金'],
+b3p:['¥10,000をお支払いいただき、ご予約確定です。','Pay the ¥10,000 deposit to confirm.','예약금 10,000엔 입금으로 예약이 확정됩니다.','支付 ¥10,000 定金后预约即确定。','支付 ¥10,000 訂金後預約即確定。'],
+b4h:['施術当日','Tattoo day','시술 당일','纹身当天','刺青當天'],
+b4p:['料金からデポジットを差し引いた残額をお支払いください。','Pay the balance after the deposit.','시술비에서 예약금을 뺀 잔액을 결제해 주세요.','请支付扣除定金后的余额。','請支付扣除訂金後的餘額。'],
+dP:['タトゥー料金から差し引かれます。ご予約申込み後48時間以内であれば全額返金可能です。','Deducted from the tattoo price. Fully refundable within 48 hours of booking.','타투 금액에서 차감됩니다. 예약 신청 후 48시간 이내라면 전액 환불 가능합니다.','定金将从纹身费用中扣除。预约后48小时内可全额退款。','訂金將從刺青費用中扣除。預約後48小時內可全額退款。'],
+dEx:['例：最終料金30,000円 → 30,000円 − 10,000円 ＝ 20,000円（施術当日お支払い）','Example: final price ¥30,000 − ¥10,000 deposit = ¥20,000 paid on the day','예: 최종 금액 30,000엔 − 예약금 10,000엔 = 20,000엔 (시술 당일 결제)','例：最终费用 ¥30,000 − 定金 ¥10,000 = ¥20,000（纹身当天支付）','例：最終費用 ¥30,000 − 訂金 ¥10,000 = ¥20,000（刺青當天支付）'],
+wH:['ご入金後、必ず以下のどちらかをお送りください','After paying, please always send one of these','입금 후 아래 중 하나를 꼭 보내주세요','付款后，请务必发送以下任意一项','付款後，請務必傳送以下任一項'],
+w1:['送金完了画面のスクリーンショット','A screenshot of the completed payment','송금 완료 화면 스크린샷','付款完成页面的截图','付款完成頁面的截圖'],
+w2:['送金メッセージにInstagram IDを記載','Your Instagram ID in the payment message','송금 메시지에 인스타그램 ID 기재','在付款备注中填写 Instagram ID','在付款備註中填寫 Instagram ID'],
+w3:['連絡がない場合、どなたのご予約金か確認できません。','Otherwise I can\'t tell whose deposit it is.','연락이 없으면 누구의 예약금인지 확인할 수 없습니다.','否则无法确认是哪位的定金。','否則無法確認是哪位的訂金。'],
+gH:['作品ギャラリー','Gallery','작품 갤러리','作品集','作品集'],
+gSub:['その他の作品はInstagramでご覧いただけます。','See more work on Instagram.','더 많은 작품은 인스타그램에서 보실 수 있어요.','更多作品请见 Instagram。','更多作品請見 Instagram。'],
+gBtn:['をフォロー','· Follow','팔로우','· 关注','· 追蹤'],
+foot:['東京・新御徒町駅 ／ 毎日10:00〜（終了時間は当日の施術により変動）','Tokyo, near Shin-Okachimachi Sta. / Daily from 10:00 (closing time varies)','도쿄 신오카치마치역 / 매일 오전 10시~ (마감 시간은 당일 시술에 따라 유동적)','东京・新御徒町站 ／ 每天10:00起（结束时间视当天纹身而定）','東京・新御徒町站 ／ 每天10:00起（結束時間視當天刺青而定）']
+};
+const nth=[n=>n+'匹目',n=>n+(n===2?'nd':n===3?'rd':'th')+' pet',n=>n+'번째',n=>'第'+n+'只',n=>'第'+n+'隻'];
+let li=0;
+const tr=k=>T[k]?T[k][li]:k;
+
+const SIZES=[5,7,10,15,20];
+const P={color:[65000,74000,95000,158000,223000],bg:[55000,63000,81000,134000,190000],paw:[32000,37000,45000,null,null]};
+const RATE={color:[1,.7,.5,.5,.5,.5],bg:[1,.7,.5,.5,.5,.5],paw:[1,.5,.3,.3,.3,.3]};
+const ADD=[{id:'a-short',k:'aShort',min:3000,max:5000},{id:'a-long',k:'aLong',min:6000,max:9000},{id:'a-small',k:'aSmall',min:3000,max:5000}];
+const DECO=[{k:'none',v:0},{k:'sm',v:15000},{k:'md',v:20000},{k:'lg',v:25000}];
+const OPTS=[['opt-1','oShort','¥3,000〜5,000'],['opt-2','oDecoS','¥15,000'],['opt-3','oCrown','¥15,000'],['opt-4','oLong','¥6,000〜9,000'],['opt-5','oDecoM','¥20,000'],['opt-6','oDecoL','¥25,000']];
+const WORKS=['corgi-tattoo','ex-cat','collie-tattoo','multi-2','ex-doberman','ragdoll-tattoo','ex-chipmunk','tabby-tattoo','multi-1','ex-paw','multi-3'];
+const yen=n=>'¥'+n.toLocaleString('ja-JP');
+const rng=(a,b)=>a===b?yen(a):yen(a)+'〜'+b.toLocaleString('ja-JP');
+const $=id=>document.getElementById(id);
+
+$('ptable').innerHTML=SIZES.map((s,i)=>`<tr><td>〜 ${s}cm</td>${['color','bg','paw'].map(k=>P[k][i]?`<td>${yen(P[k][i])}</td>`:'<td class="na">—</td>').join('')}</tr>`).join('');
+$('sizes').innerHTML=SIZES.map((s,i)=>`<label><input type="radio" name="sz" id="sz${s}" value="${i}"${s===7?' checked':''}><span class="num">〜${s}cm</span></label>`).join('');
+$('pets').innerHTML=[1,2,3,4,5,6].map(n=>`<label><input type="radio" name="n" id="n${n}" value="${n}"${n===1?' checked':''}><span class="num">${n}</span></label>`).join('');
+$('track').innerHTML=WORKS.concat(WORKS).map((w,i)=>`<img src="img/${w}.jpg" alt=""${i>=WORKS.length?' aria-hidden="true"':''}>`).join('');
+$('iggrid').innerHTML=WORKS.slice(0,9).map(w=>`<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener"><img src="img/${w}.jpg" alt="Won tattoos work" loading="lazy"></a>`).join('');
+
+const f=$('cf'),tot=$('tot'),rows=$('rows');
+const renderLabels=()=>{
+  const checked=ADD.map(a=>$(a.id)?.checked);
+  $('addons').innerHTML=ADD.map((a,i)=>`<label><input type="checkbox" id="${a.id}"${checked[i]?' checked':''}><span>${tr(a.k)}</span><em>+${rng(a.min,a.max)}</em></label>`).join('');
+  const dv=f.dc?f.dc.value:'0';
+  $('deco').innerHTML=DECO.map((d,i)=>`<label><input type="radio" name="dc" id="dc${i}" value="${d.v}"${String(d.v)===dv?' checked':''}><span>${tr(d.k)}${d.v?' <b class="num">+'+yen(d.v)+'</b>':''}</span></label>`).join('');
+  $('alist').innerHTML=ADD.map(a=>`<li><span>${tr(a.k)}</span><b>+${rng(a.min,a.max)}</b></li>`).join('')+`<li><span>${tr('aDeco')}</span><b>+¥15,000 / 20,000 / 25,000</b></li>`;
+  $('opts').innerHTML=OPTS.map(o=>`<div class="opt"><img src="img/${o[0]}.jpg" alt="${tr(o[1])}" loading="lazy"><p><span>${tr(o[1])}</span><b>+ ${o[2]}</b></p></div>`).join('');
+};
+const calc=()=>{
+  const st=f.st.value;
+  SIZES.forEach((s,i)=>{$('sz'+s).disabled=!P[st][i];});
+  let si=+f.sz.value;
+  if(!P[st][si]){si=2;$('sz10').checked=true;}
+  const n=+f.n.value,base=P[st][si];
+  const r=[[`${tr('rBase')} <span class="num">(〜${SIZES[si]}cm)</span>`,base,base]];
+  let lo=base,hi=base;
+  for(let k=1;k<n;k++){const v=Math.round(base*RATE[st][k]/100)*100;lo+=v;hi+=v;
+    r.push([`${nth[li](k+1)} <span class="num">(${RATE[st][k]*100}%)</span>`,v,v]);}
+  let amin=0,amax=0;
+  for(const a of ADD)if($(a.id).checked){amin+=a.min;amax+=a.max;}
+  if(amax){lo+=amin;hi+=amax;r.push([tr('rText'),amin,amax]);}
+  const d=+f.dc.value;
+  if(d){lo+=d;hi+=d;r.push([tr('rDeco'),d,d]);}
+  r.push([tr('rDep'),-10000,-10000]);
+  tot.innerHTML=lo===hi?yen(lo):`${yen(lo)}<small>〜${hi.toLocaleString('ja-JP')}</small>`;
+  rows.innerHTML=r.map(x=>`<li><span>${x[0]}</span><b>${x[1]<0?'− '+yen(-x[1]):rng(x[1],x[2])}</b></li>`).join('')+`<li><span>${tr('rDay')}</span><b>${rng(lo-10000,hi-10000)}</b></li>`;
+  tot.classList.remove('flash');void tot.offsetWidth;tot.classList.add('flash');setTimeout(()=>tot.classList.remove('flash'),250);
+};
+f.addEventListener('change',calc);
+
+const setLang=l=>{
+  li=Math.max(0,LANGS.indexOf(l));
+  const h=document.documentElement;h.dataset.lang=LANGS[li];h.lang=['ja','en','ko','zh-Hans','zh-Hant'][li];
+  document.querySelectorAll('[data-t]').forEach(el=>{el.innerHTML=tr(el.dataset.t);});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===LANGS[li]));
+  renderLabels();calc();
+  try{localStorage.setItem('won-lang',LANGS[li])}catch(e){}
+};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let saved=null;try{saved=localStorage.getItem('won-lang')}catch(e){}
+const nl=(navigator.language||'ja').toLowerCase();
+setLang(saved||(nl.startsWith('ko')?'ko':/^zh-(tw|hk|mo|hant)/.test(nl)?'tw':nl.startsWith('zh')?'zh':'ja'));
+
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='✓';}catch(e){b.textContent=b.dataset.c;}
+  setTimeout(()=>b.textContent='Copy',1500);}));
+}
+</script>
+</body>
+</html>
