@@ -80,7 +80,7 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10
 @keyframes slide{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ribbon{overflow-x:auto}}
 .strip{background:var(--blk);color:var(--onblk)}
-.strip .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 32px}
+.strip .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;max-width:820px}
 .strip h3{margin:0 0 2px;font-size:13px;font-weight:500;opacity:.7}
 .sv{display:block;font-family:Outfit,sans-serif;font-weight:400;font-size:13px;opacity:.65;margin-top:2px}
 .strip p{margin:0;font-size:15px;font-weight:700;line-height:1.4}
@@ -229,7 +229,6 @@ footer .logo{font-size:34px}
     <a href="#options" data-t="navAdd">追加デザイン</a>
     <a href="#calc" data-t="navCalc">見積もり</a>
     <a href="#booking" data-t="navBook">ご予約</a>
-    <a href="#works" data-t="navWorks">作品</a>
   </div>
   <div class="lang" role="group" aria-label="Language">
     <button type="button" data-l="ja" aria-pressed="true">日本語</button>
@@ -246,7 +245,6 @@ footer .logo{font-size:34px}
     <div class="intro">
       <p class="lead" data-t="lead">大切なペットとの思い出を、<br>特別なアートとして。</p>
       <ul class="pts"><li data-t="p1"></li><li data-t="p2"></li><li data-t="p3"></li><li data-t="p4"></li></ul>
-      <p data-t="intro">ペットタトゥーを専門にしているアーティストのWonです。15年以上の経験があり、世界7カ国以上で活動してきました。現在は東京を拠点に活動しています。</p>
       <ul class="facts">
         <li data-t="f1">新御徒町駅</li><li data-t="f2">毎日 10:00〜</li><li data-t="f3">2027年1月までご予約受付中</li>
       </ul>
@@ -259,7 +257,6 @@ footer .logo{font-size:34px}
         <div class="pair"><img src="img/ragdoll-photo.jpg" alt="Cat photo"><img src="img/ragdoll-tattoo.jpg" alt="Cat tattoo"></div>
         <div class="pair"><img src="img/tabby-photo.jpg" alt="Tabby cat photo"><img src="img/tabby-tattoo.jpg" alt="Tabby cat tattoo"></div>
       </div>
-      <p class="cap" data-t="cap">左：お客様のペット写真 → 右：実際のタトゥー</p>
     </div>
   </div>
 </div></header>
@@ -268,7 +265,6 @@ footer .logo{font-size:34px}
 
 <section class="strip band" style="padding-block:28px"><div class="wrap">
   <div><h3 data-t="s1h">いちばん人気のサイズ</h3><p><span class="num">5〜10cm</span><small class="sv num">¥55,000〜95,000</small></p></div>
-  <div><h3 data-t="s2h">ブラック＆グレー</h3><p data-t="s2p">カラーより約15%低い料金</p></div>
   <div><h3 data-t="s3h">デポジット</h3><p><span class="num">¥10,000</span> <span data-t="s3p">（料金から差引）</span></p></div>
 </div></section>
 
@@ -295,13 +291,7 @@ footer .logo{font-size:34px}
       <thead><tr><th data-t="tSize">サイズ</th><th data-t="tColor">カラー</th><th>Black &amp; Grey</th><th>Paw Print</th></tr></thead>
       <tbody id="ptable"></tbody>
     </table>
-    <p class="hint tnote" data-t="tNote">5〜10cmがいちばん人気のサイズです。ほかのサイズは下の見積もりでご確認ください。</p></div>
-  </div>
-  <div class="ex">
-    <figure><img src="img/ex-cat.jpg" alt="Color cat tattoo" loading="lazy"><figcaption data-t="tColor">カラー</figcaption></figure>
-    <figure><img src="img/ex-chipmunk.jpg" alt="Color chipmunk tattoo" loading="lazy"><figcaption data-t="tColor">カラー</figcaption></figure>
-    <figure><img src="img/ex-doberman.jpg" alt="Black and grey dog tattoo" loading="lazy"><figcaption>Black &amp; Grey</figcaption></figure>
-    <figure><img src="img/ex-paw.jpg" alt="Paw print tattoo" loading="lazy"><figcaption>Paw Print</figcaption></figure>
+    <p class="hint tnote" data-t="tNote">ほかのサイズは下の見積もりでご確認ください。</p></div>
   </div>
 </div></section>
 
@@ -374,7 +364,7 @@ footer .logo{font-size:34px}
     <div>
       <div class="depbox"><span data-t="s3h">デポジット</span><span class="num">¥10,000</span>
         <p data-t="dP">タトゥー料金から差し引かれます。ご予約申込み後48時間以内であれば全額返金可能です。</p></div>
-      <p class="small" style="margin-top:12px" data-t="dEx">例：最終料金30,000円 → 30,000円 − 10,000円 ＝ 20,000円（施術当日お支払い）</p>
+      <p class="small" style="margin-top:12px" data-t="dEx">例：最終料金80,000円 → 80,000円 − 10,000円 ＝ 70,000円（施術当日お支払い）</p>
     </div>
     <div>
       <div class="pay">
@@ -389,13 +379,6 @@ footer .logo{font-size:34px}
   </div>
 </div></section>
 
-<section class="band" id="works"><div class="wrap">
-  <div class="ighead">
-    <div><h2 data-t="gH">作品ギャラリー</h2><p class="sub" data-t="gSub">その他の作品はInstagramでご覧いただけます。</p></div>
-    <a class="btn" href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener"><span class="num">@wontattoos</span>&nbsp;<span data-t="gBtn">をフォロー</span></a>
-  </div>
-  <div class="iggrid" id="iggrid"></div>
-</div></section>
 
 <footer class="band"><div class="wrap">
   <div><a class="logo" href="#top">won<span>tattoos</span></a>
@@ -441,7 +424,7 @@ s3p:['（料金から差引）','(deducted from price)','(시술비에서 차감
 pH:['サイズごとに料金が決まります','Prices are set by size','사이즈에 따라 금액이 정해집니다','价格按尺寸决定','價格依尺寸決定'],
 pSub:['ペット1匹あたりの基本料金です。ブラック＆グレーはカラーより約15%低い料金です。','Base price for one pet. Black & grey is about 15% lower than color.','반려동물 1마리 기준 기본 금액입니다. 블랙 앤 그레이는 컬러보다 약 15% 낮은 금액이에요.','以下为一只宠物的基本价格。黑灰比彩色低约15%。','以下為一隻寵物的基本價格。黑灰比彩色低約15%。'],
 pMeasure:['顔だけでも全身でも、縦・横のうちいちばん長い辺でサイズを測ります。','Whether it\'s a face or a full body, size is measured by the longest side, width or height.','얼굴만이든 전신이든, 가로·세로 중 가장 긴 변을 기준으로 사이즈를 잽니다.','无论只纹脸部还是全身，都以长、宽中最长的一边为准。','無論只刺臉部還是全身，都以長、寬中最長的一邊為準。'],
-tNote:['5〜10cmがいちばん人気のサイズです。ほかのサイズは下の見積もりでご確認ください。','5–10 cm is the most popular size. Check other sizes in the estimate below.','5~10cm가 가장 인기 있는 사이즈예요. 다른 사이즈는 아래 견적에서 확인해 보세요.','5~10cm是最受欢迎的尺寸。其他尺寸请在下方估价中查看。','5~10cm是最受歡迎的尺寸。其他尺寸請在下方估價中查看。'],
+tNote:['ほかのサイズは下の見積もりでご確認ください。','Check other sizes in the estimate below.','다른 사이즈는 아래 견적에서 확인해 보세요.','其他尺寸请在下方估价中查看。','其他尺寸請在下方估價中查看。'],
 slHint:['指でスライドすると、0.5cm単位でサイズと料金が変わります','Slide to change the size in 0.5 cm steps — the price updates live','손가락으로 밀면 0.5cm 단위로 사이즈와 금액이 바뀝니다','滑动即可以0.5cm为单位调整尺寸，价格即时更新','滑動即可以0.5cm為單位調整尺寸，價格即時更新'],
 pawMax:['10cmまで','Up to 10 cm','10cm까지','最大10cm','最大10cm'],
 tSize:['サイズ','Size','사이즈','尺寸','尺寸'],
@@ -498,7 +481,7 @@ b3p:['¥10,000をお支払いいただき、ご予約確定です。','Pay the �
 b4h:['施術当日','Tattoo day','시술 당일','纹身当天','刺青當天'],
 b4p:['料金からデポジットを差し引いた残額をお支払いください。','Pay the balance after the deposit.','시술비에서 예약금을 뺀 잔액을 결제해 주세요.','请支付扣除定金后的余额。','請支付扣除訂金後的餘額。'],
 dP:['タトゥー料金から差し引かれます。ご予約申込み後48時間以内であれば全額返金可能です。','Deducted from the tattoo price. Fully refundable within 48 hours of booking.','타투 금액에서 차감됩니다. 예약 신청 후 48시간 이내라면 전액 환불 가능합니다.','定金将从纹身费用中扣除。预约后48小时内可全额退款。','訂金將從刺青費用中扣除。預約後48小時內可全額退款。'],
-dEx:['例：最終料金30,000円 → 30,000円 − 10,000円 ＝ 20,000円（施術当日お支払い）','Example: final price ¥30,000 − ¥10,000 deposit = ¥20,000 paid on the day','예: 최종 금액 30,000엔 − 예약금 10,000엔 = 20,000엔 (시술 당일 결제)','例：最终费用 ¥30,000 − 定金 ¥10,000 = ¥20,000（纹身当天支付）','例：最終費用 ¥30,000 − 訂金 ¥10,000 = ¥20,000（刺青當天支付）'],
+dEx:['例：最終料金80,000円 → 80,000円 − 10,000円 ＝ 70,000円（施術当日お支払い）','Example: final price ¥80,000 − ¥10,000 deposit = ¥70,000 paid on the day','예: 최종 금액 80,000엔 − 예약금 10,000엔 = 70,000엔 (시술 당일 결제)','例：最终费用 ¥80,000 − 定金 ¥10,000 = ¥70,000（纹身当天支付）','例：最終費用 ¥80,000 − 訂金 ¥10,000 = ¥70,000（刺青當天支付）'],
 wH:['ご入金後、必ず以下のどちらかをお送りください','After paying, please always send one of these','입금 후 아래 중 하나를 꼭 보내주세요','付款后，请务必发送以下任意一项','付款後，請務必傳送以下任一項'],
 w1:['送金完了画面のスクリーンショット','A screenshot of the completed payment','송금 완료 화면 스크린샷','付款完成页面的截图','付款完成頁面的截圖'],
 w2:['送金メッセージにInstagram IDを記載','Your Instagram ID in the payment message','송금 메시지에 인스타그램 ID 기재','在付款备注中填写 Instagram ID','在付款備註中填寫 Instagram ID'],
@@ -537,7 +520,6 @@ const fmt=v=>(Number.isInteger(v)?v:v.toFixed(1));
 
 $('pets').innerHTML=[1,2,3,4,5,6].map(n=>`<label><input type="radio" name="n" id="n${n}" value="${n}"${n===1?' checked':''}><span class="num">${n}</span></label>`).join('');
 $('track').innerHTML=WORKS.concat(WORKS).map((w,i)=>`<img src="img/${w}.jpg" alt=""${i>=WORKS.length?' aria-hidden="true"':''}>`).join('');
-$('iggrid').innerHTML=WORKS.slice(0,9).map(w=>`<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener"><img src="img/${w}.jpg" alt="Won tattoos work" loading="lazy"></a>`).join('');
 
 const f=$('cf'),tot=$('tot'),rows=$('rows');
 const renderLabels=()=>{
@@ -546,7 +528,7 @@ const renderLabels=()=>{
   const dv=f.dc?f.dc.value:'0';
   $('deco').innerHTML=DECO.map((d,i)=>`<label><input type="radio" name="dc" id="dc${i}" value="${d.v}"${String(d.v)===dv?' checked':''}><span>${tr(d.k)}${d.v?' <b class="num">+'+yen(d.v)+'</b>':''}</span></label>`).join('');
   $('alist').innerHTML=ADD.map(a=>`<li><span>${tr(a.k)}</span><b>+${rng(a.min,a.max)}</b></li>`).join('')+`<li><span>${tr('aDeco')}<small><span class="nw">${tr('sm')} ¥15,000</span> · <span class="nw">${tr('md')} ¥20,000</span> · <span class="nw">${tr('lg')} ¥25,000</span></small></span><b>+¥15,000〜25,000</b></li>`;
-  $('opts').innerHTML=OPTS.map(o=>`<div class="opt"><div class="pair"><img src="img/${o[0]}-a.jpg" alt="" loading="lazy"><img src="img/${o[0]}-b.jpg" alt="${tr(o[1])}" loading="lazy"></div><p><span>${tr(o[1])}</span><b>+ ${o[2]}</b></p></div>`).join('');
+  $('opts').innerHTML=OPTS.map(o=>`<div class="opt"><div class="pair"><img src="img/${o[0]}-a.jpg" alt="" loading="lazy"><img src="img/${o[0]}-b.jpg" alt="${tr(o[1])}" loading="lazy"></div><p><span>${tr(o[1])}</span></p></div>`).join('');
 };
 const calc=()=>{
   const st=f.st.value;
