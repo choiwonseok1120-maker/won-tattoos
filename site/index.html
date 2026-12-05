@@ -91,6 +91,31 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10
 .mlab{font:700 15px "Noto Sans JP","Noto Sans KR","Noto Sans SC",sans-serif;fill:#e0251b}
 .measure p{margin:12px 0 0;font-size:14px;color:#5d5b50}
 .tbl{overflow-x:auto}
+.sizer{background:var(--card);border-radius:18px;padding:clamp(18px,2.5vw,26px)}
+.szhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:700}
+.sznow b{font-size:clamp(40px,6vw,56px);line-height:1;letter-spacing:-.02em}
+.sznow small{font:500 18px Outfit,sans-serif;margin-left:2px;color:var(--mute)}
+.rwrap{position:relative;padding-bottom:22px;margin-top:6px}
+.rng{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0;cursor:pointer;--p:30%;touch-action:pan-y}
+.rng::-webkit-slider-runnable-track{height:8px;border-radius:99px;background:linear-gradient(to right,var(--olive) var(--p),var(--line) var(--p))}
+.rng::-moz-range-track{height:8px;border-radius:99px;background:var(--line)}
+.rng::-moz-range-progress{height:8px;border-radius:99px;background:var(--olive)}
+.rng::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-11px;border-radius:50%;background:#fff;border:3px solid var(--olive);box-shadow:0 2px 8px rgb(0 0 0/.18)}
+.rng::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--olive);box-shadow:0 2px 8px rgb(0 0 0/.18)}
+.rng:focus-visible{outline:none}
+.rng:focus-visible::-webkit-slider-thumb{outline:3px solid var(--olive);outline-offset:3px}
+.ticks{position:absolute;left:15px;right:15px;bottom:0;height:18px;font:500 12px Outfit,sans-serif;color:var(--mute)}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.sizer .hint{margin:4px 0 14px}
+.live{display:grid;gap:8px}
+.live div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--bg);border-radius:12px;padding:10px 16px}
+.live span{font-size:14px;font-weight:500}
+.live b{font-size:clamp(20px,2.4vw,26px);font-weight:700}
+.live b.na{font-size:14px;font-weight:500;color:var(--grey)}
+.full{margin-top:20px;border-top:1px solid var(--line)}
+.full summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:14px;min-height:44px}
+.full summary:focus-visible{outline:3px solid var(--olive);outline-offset:2px}
+.szc{font-size:15px;margin-left:6px}
 table{border-collapse:collapse;width:100%}
 th,td{padding:10px 10px;text-align:right;border-bottom:1px solid var(--line)}
 th{font-size:14px;vertical-align:bottom}
@@ -141,6 +166,8 @@ legend{font-weight:700;margin-bottom:6px;font-size:14px}
 .chk label{display:flex;align-items:center;gap:10px;min-height:42px;padding:0 12px;font-size:14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer}
 .chk input{width:20px;height:20px;accent-color:var(--blk);flex:none}
 .chk em{font-style:normal;margin-left:auto;color:var(--red);white-space:nowrap;font-family:Outfit,sans-serif;font-weight:600}
+.chk label>span{flex:1;min-width:0;line-height:1.4;padding-block:6px}
+@media(max-width:600px){.chk em{font-size:13px}}
 .result{position:sticky;top:84px;background:var(--blk);color:var(--onblk);border-radius:18px;padding:clamp(20px,3vw,32px)}
 .result h3{margin:0;font-size:15px;font-weight:500;opacity:.75}
 .total{font:700 clamp(34px,4.2vw,48px)/1.05 Outfit,sans-serif;letter-spacing:-.02em;margin:6px 0 16px;white-space:nowrap}
@@ -256,11 +283,23 @@ footer .logo{font-size:34px}
       </div>
       <p data-t="pMeasure">顔だけでも全身でも、縦・横のうちいちばん長い辺でサイズを測ります。</p>
     </div>
+    <div class="sizer">
+      <div class="szhead"><span data-t="tSize">サイズ</span><div class="sznow"><b class="num" id="szv">7</b><small>cm</small></div></div>
+      <div class="rwrap"><input type="range" class="rng" id="szr" min="1" max="20" step="0.5" value="7" aria-label="Size (cm)"><div class="ticks" id="ticks"></div></div>
+      <p class="hint" data-t="slHint">スライダーを動かすとサイズと料金が変わります</p>
+      <div class="live">
+        <div><span data-t="tColor">カラー</span><b class="num" id="lvc"></b></div>
+        <div><span>Black &amp; Grey</span><b class="num" id="lvb"></b></div>
+        <div><span>Paw Print</span><b class="num" id="lvp"></b></div>
+      </div>
+    </div>
+  </div>
+  <details class="full"><summary data-t="fullT">1cm単位の料金表を見る</summary>
     <div class="tbl"><table>
       <thead><tr><th data-t="tSize">サイズ</th><th data-t="tColor">カラー</th><th>Black &amp; Grey</th><th>Paw Print</th></tr></thead>
       <tbody id="ptable"></tbody>
     </table></div>
-  </div>
+  </details>
   <div class="ex">
     <figure><img src="img/ex-cat.jpg" alt="Color cat tattoo" loading="lazy"><figcaption data-t="tColor">カラー</figcaption></figure>
     <figure><img src="img/ex-chipmunk.jpg" alt="Color chipmunk tattoo" loading="lazy"><figcaption data-t="tColor">カラー</figcaption></figure>
@@ -304,7 +343,7 @@ footer .logo{font-size:34px}
         <label><input type="radio" name="st" id="st-bg" value="bg"><span>Black &amp; Grey</span></label>
         <label><input type="radio" name="st" id="st-paw" value="paw"><span>Paw Print</span></label>
       </div></fieldset>
-      <fieldset><legend data-t="lSize">サイズ（長い方の辺）</legend><div class="seg" id="sizes"></div></fieldset>
+      <fieldset><legend><span data-t="lSize">サイズ（長い方の辺）</span> <b class="num szc" id="szv2">7cm</b></legend><div class="rwrap"><input type="range" class="rng" id="szr2" min="1" max="20" step="0.5" value="7" aria-label="Size (cm)"><div class="ticks" id="ticks2"></div></div></fieldset>
       <fieldset><legend data-t="lPets">ペットの数（1日6匹まで）</legend><div class="seg" id="pets"></div></fieldset>
       <fieldset><legend data-t="lAdd">文字・ワンポイント</legend><div class="chk" id="addons"></div></fieldset>
       <fieldset style="margin:0"><legend data-t="lDeco">デザイン追加（花・背景・王冠など）</legend>
@@ -400,6 +439,9 @@ s3p:['（料金から差引）','(deducted from price)','(시술비에서 차감
 pH:['サイズごとに料金が決まります','Prices are set by size','사이즈에 따라 금액이 정해집니다','价格按尺寸决定','價格依尺寸決定'],
 pSub:['ペット1匹あたりの基本料金です。ブラック＆グレーはカラーより約15%低い料金です。','Base price for one pet. Black & grey is about 15% lower than color.','반려동물 1마리 기준 기본 금액입니다. 블랙 앤 그레이는 컬러보다 약 15% 낮은 금액이에요.','以下为一只宠物的基本价格。黑灰比彩色低约15%。','以下為一隻寵物的基本價格。黑灰比彩色低約15%。'],
 pMeasure:['顔だけでも全身でも、縦・横のうちいちばん長い辺でサイズを測ります。','Whether it\'s a face or a full body, size is measured by the longest side, width or height.','얼굴만이든 전신이든, 가로·세로 중 가장 긴 변을 기준으로 사이즈를 잽니다.','无论只纹脸部还是全身，都以长、宽中最长的一边为准。','無論只刺臉部還是全身，都以長、寬中最長的一邊為準。'],
+slHint:['スライダーを動かすと、0.5cm単位でサイズと料金が変わります','Drag the slider to change the size in 0.5 cm steps and see the price','슬라이더를 밀면 0.5cm 단위로 사이즈와 금액이 바뀝니다','拖动滑块，尺寸以0.5cm为单位变化，价格即时更新','拖動滑桿，尺寸以0.5cm為單位變化，價格即時更新'],
+fullT:['1cm単位の料金表を見る','See the full price table (1 cm steps)','1cm 단위 전체 가격표 보기','查看完整价格表（1cm单位）','查看完整價目表（1cm單位）'],
+pawMax:['10cmまで','Up to 10 cm','10cm까지','最大10cm','最大10cm'],
 tSize:['サイズ','Size','사이즈','尺寸','尺寸'],
 tColor:['カラー','Color','컬러','彩色','彩色'],
 mH:['2匹目からはお得に追加できます','Each additional pet costs less','두 번째 아이부터는 더 낮은 금액으로 추가돼요','第二只起优惠追加','第二隻起優惠追加'],
@@ -468,9 +510,14 @@ const nth=[n=>n+'匹目',n=>n+(n===2?'nd':n===3?'rd':'th')+' pet',n=>n+'번째',
 let li=0;
 const tr=k=>T[k]?T[k][li]:k;
 
-const SIZES=[5,7,10,15,20];
-const P={color:[65000,74000,95000,158000,223000],bg:[55000,63000,81000,134000,190000],paw:[32000,37000,45000,null,null]};
-const RATE={color:[1,.7,.5,.5,.5,.5],bg:[1,.7,.5,.5,.5,.5],paw:[1,.5,.3,.3,.3,.3]};
+const COLOR={5:65000,6:69000,7:74000,8:80000,9:87000,10:95000,11:107000,12:119000,13:132000,14:145000,15:158000,16:171000,17:184000,18:197000,19:210000,20:223000};
+const PAWK={5:32000,7:37000,10:45000};
+const r1k=x=>Math.round(x/1000)*1000;
+const lerp=(pts,x)=>{const ks=Object.keys(pts).map(Number).sort((a,b)=>a-b);if(x<=ks[0])return pts[ks[0]];for(let i=1;i<ks.length;i++){if(x<=ks[i]){const a=ks[i-1],b=ks[i];return pts[a]+(pts[b]-pts[a])*(x-a)/(b-a);}}return null;};
+const priceC=sz=>sz<=5?COLOR[5]:Number.isInteger(sz)?COLOR[sz]:r1k((COLOR[Math.floor(sz)]+COLOR[Math.ceil(sz)])/2);
+const PRICE={color:sz=>priceC(sz),bg:sz=>Math.round(priceC(sz)*85/100000)*1000,paw:sz=>sz>10?null:r1k(lerp(PAWK,sz))};
+const TABLE=[5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20];
+const RATE={color:[100,70,50,50,50,50],bg:[100,70,50,50,50,50],paw:[100,50,30,30,30,30]};
 const ADD=[{id:'a-short',k:'aShort',min:3000,max:5000},{id:'a-long',k:'aLong',min:6000,max:9000},{id:'a-small',k:'aSmall',min:3000,max:5000}];
 const DECO=[{k:'none',v:0},{k:'sm',v:15000},{k:'md',v:20000},{k:'lg',v:25000}];
 const OPTS=[['opt-1','oShort','¥3,000〜5,000'],['opt-2','oDecoS','¥15,000'],['opt-3','oCrown','¥15,000'],['opt-4','oLong','¥6,000〜9,000'],['opt-5','oDecoM','¥20,000'],['opt-6','oDecoL','¥25,000']];
@@ -479,8 +526,18 @@ const yen=n=>'¥'+n.toLocaleString('ja-JP');
 const rng=(a,b)=>a===b?yen(a):yen(a)+'〜'+b.toLocaleString('ja-JP');
 const $=id=>document.getElementById(id);
 
-$('ptable').innerHTML=SIZES.map((s,i)=>`<tr><td>〜 ${s}cm</td>${['color','bg','paw'].map(k=>P[k][i]?`<td>${yen(P[k][i])}</td>`:'<td class="na">—</td>').join('')}</tr>`).join('');
-$('sizes').innerHTML=SIZES.map((s,i)=>`<label><input type="radio" name="sz" id="sz${s}" value="${i}"${s===7?' checked':''}><span class="num">〜${s}cm</span></label>`).join('');
+$('ptable').innerHTML=TABLE.map(s=>`<tr><td>${s===5?'1〜5':s}cm</td>${['color','bg','paw'].map(k=>{const v=PRICE[k](s);return v?`<td>${yen(v)}</td>`:'<td class="na">—</td>';}).join('')}</tr>`).join('');
+const tickHtml=[1,5,10,15,20].map(v=>`<span style="left:${(v-1)/19*100}%">${v}</span>`).join('');
+$('ticks').innerHTML=tickHtml;$('ticks2').innerHTML=tickHtml;
+let size=7;
+const szr=$('szr'),szr2=$('szr2');
+const paint=el=>{el.style.setProperty('--p',((+el.value-+el.min)/(+el.max-+el.min)*100)+'%');};
+const fmt=v=>(Number.isInteger(v)?v:v.toFixed(1));
+const live=()=>{
+  $('szv').textContent=fmt(size);
+  [['lvc','color'],['lvb','bg'],['lvp','paw']].forEach(([id,k])=>{const v=PRICE[k](size),el=$(id);if(v){el.textContent=yen(v);el.className='num';}else{el.textContent=tr('pawMax');el.className='num na';}});
+  szr.value=size;paint(szr);
+};
 $('pets').innerHTML=[1,2,3,4,5,6].map(n=>`<label><input type="radio" name="n" id="n${n}" value="${n}"${n===1?' checked':''}><span class="num">${n}</span></label>`).join('');
 $('track').innerHTML=WORKS.concat(WORKS).map((w,i)=>`<img src="img/${w}.jpg" alt=""${i>=WORKS.length?' aria-hidden="true"':''}>`).join('');
 $('iggrid').innerHTML=WORKS.slice(0,9).map(w=>`<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener"><img src="img/${w}.jpg" alt="Won tattoos work" loading="lazy"></a>`).join('');
@@ -496,14 +553,14 @@ const renderLabels=()=>{
 };
 const calc=()=>{
   const st=f.st.value;
-  SIZES.forEach((s,i)=>{$('sz'+s).disabled=!P[st][i];});
-  let si=+f.sz.value;
-  if(!P[st][si]){si=2;$('sz10').checked=true;}
-  const n=+f.n.value,base=P[st][si];
-  const r=[[`${tr('rBase')} <span class="num">(〜${SIZES[si]}cm)</span>`,base,base]];
+  szr2.max=st==='paw'?10:20;
+  if(st==='paw'&&size>10){size=10;}
+  szr2.value=size;paint(szr2);$('szv2').textContent=fmt(size)+'cm';live();
+  const n=+f.n.value,base=PRICE[st](size);
+  const r=[[`${tr('rBase')} <span class="num">(${fmt(size)}cm)</span>`,base,base]];
   let lo=base,hi=base;
-  for(let k=1;k<n;k++){const v=Math.round(base*RATE[st][k]/100)*100;lo+=v;hi+=v;
-    r.push([`${nth[li](k+1)} <span class="num">(${RATE[st][k]*100}%)</span>`,v,v]);}
+  for(let k=1;k<n;k++){const v=Math.round(base*RATE[st][k]/100000)*1000;lo+=v;hi+=v;
+    r.push([`${nth[li](k+1)} <span class="num">(${RATE[st][k]}%)</span>`,v,v]);}
   let amin=0,amax=0;
   for(const a of ADD)if($(a.id).checked){amin+=a.min;amax+=a.max;}
   if(amax){lo+=amin;hi+=amax;r.push([tr('rText'),amin,amax]);}
@@ -515,6 +572,8 @@ const calc=()=>{
   tot.classList.remove('flash');void tot.offsetWidth;tot.classList.add('flash');setTimeout(()=>tot.classList.remove('flash'),250);
 };
 f.addEventListener('change',calc);
+szr.addEventListener('input',()=>{size=+szr.value;live();calc();});
+szr2.addEventListener('input',()=>{size=+szr2.value;calc();});
 
 const setLang=l=>{
   li=Math.max(0,LANGS.indexOf(l));
