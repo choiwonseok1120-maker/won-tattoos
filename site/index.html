@@ -155,8 +155,9 @@ td.na{color:var(--grey)}
 .opt{background:var(--card);border-radius:14px;overflow:hidden}
 .opt .pair{border-radius:14px 14px 0 0;box-shadow:none}
 .opt .pair img:first-child{object-fit:cover;padding:0;background:none}
-.opt p{margin:0;padding:8px 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}
-.opt p b{color:var(--red);font-family:Outfit,sans-serif;white-space:nowrap}
+.opt p{margin:0;padding:7px 10px 8px;display:flex;flex-direction:column;gap:1px;font-size:12.5px;line-height:1.4;color:var(--mute)}
+.opt p b{color:var(--red);font:600 12.5px Outfit,sans-serif;white-space:nowrap}
+.opt .pair::after{width:18px;height:18px;font-size:14px}
 .calc{background:var(--yel)}
 .cgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
 .panel{background:var(--bg);border-radius:18px;padding:clamp(18px,2.5vw,28px)}
@@ -217,7 +218,7 @@ footer .logo{font-size:34px}
 .small{font-size:13px;color:var(--mute)}
 @media(max-width:900px){.hgrid,.pricegrid,.cgrid,.mgrid,.dep{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.result{position:static}.hero{background:linear-gradient(160deg,var(--yel) 0 55%,var(--bg) 55%)}.iggrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:900px){.opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.strip.band{padding-block:14px!important}.strip .wrap{grid-template-columns:minmax(0,1fr);gap:0}.strip .wrap>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid rgb(255 255 255/.12)}.strip .wrap>div:last-child{border:0}.strip h3{margin:0;font-size:13px}.strip p{font-size:14px;text-align:right}.links{display:none}.ex{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr);gap:12px}.m3{gap:6px}.pairs{gap:8px}th,td{padding:10px 6px}td{font-size:16px}th{font-size:13px}.steps{grid-template-columns:minmax(0,1fr)}.hgrid{display:flex;flex-direction:column-reverse}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.dot{width:40px;height:40px;font-size:13px}}
+@media(max-width:600px){.strip.band{padding-block:14px!important}.strip .wrap{grid-template-columns:minmax(0,1fr);gap:0}.strip .wrap>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid rgb(255 255 255/.12)}.strip .wrap>div:last-child{border:0}.strip h3{margin:0;font-size:13px}.strip p{font-size:14px;text-align:right}.links{display:none}.ex{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.m3{gap:6px}.pairs{gap:8px}th,td{padding:10px 6px}td{font-size:16px}th{font-size:13px}.steps{grid-template-columns:minmax(0,1fr)}.hgrid{display:flex;flex-direction:column-reverse}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.dot{width:40px;height:40px;font-size:13px}}
 @media(prefers-reduced-motion:no-preference){.total{transition:color .2s}.total.flash{color:#fff38d}}
 </style>
 </head>
@@ -528,7 +529,7 @@ const renderLabels=()=>{
   const dv=f.dc?f.dc.value:'0';
   $('deco').innerHTML=DECO.map((d,i)=>`<label><input type="radio" name="dc" id="dc${i}" value="${d.v}"${String(d.v)===dv?' checked':''}><span>${tr(d.k)}${d.v?' <b class="num">+'+yen(d.v)+'</b>':''}</span></label>`).join('');
   $('alist').innerHTML=ADD.map(a=>`<li><span>${tr(a.k)}</span><b>+${rng(a.min,a.max)}</b></li>`).join('')+`<li><span>${tr('aDeco')}<small><span class="nw">${tr('sm')} ¥15,000</span> · <span class="nw">${tr('md')} ¥20,000</span> · <span class="nw">${tr('lg')} ¥25,000</span></small></span><b>+¥15,000〜25,000</b></li>`;
-  $('opts').innerHTML=OPTS.map(o=>`<div class="opt"><div class="pair"><img src="img/${o[0]}-a.jpg" alt="" loading="lazy"><img src="img/${o[0]}-b.jpg" alt="${tr(o[1])}" loading="lazy"></div><p><span>${tr(o[1])}</span></p></div>`).join('');
+  $('opts').innerHTML=OPTS.map(o=>`<div class="opt"><div class="pair"><img src="img/${o[0]}-a.jpg" alt="" loading="lazy"><img src="img/${o[0]}-b.jpg" alt="${tr(o[1])}" loading="lazy"></div><p><span>${tr(o[1])}</span><b>+${o[2]}</b></p></div>`).join('');
 };
 const calc=()=>{
   const st=f.st.value;
