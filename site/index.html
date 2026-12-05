@@ -70,7 +70,7 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10
 .pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:var(--bg);border-radius:14px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 6px 18px rgb(0 0 0/.06);position:relative}
 .pair img{aspect-ratio:1;object-fit:cover;width:100%}
 .pair img:first-child{object-fit:contain;background:#fff;padding:6px}
-.pair::after{content:"→";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:700}
+.pair::after{content:"›";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:rgb(255 255 255/.85);color:#3a382e;display:grid;place-items:center;font:500 17px/1 Outfit,sans-serif;padding-bottom:2px;box-shadow:0 1px 4px rgb(0 0 0/.15)}
 .cap{font-size:13px;color:var(--mute);margin-top:10px}
 /* photo ribbon */
 .ribbon{overflow:hidden;background:var(--bg);padding-block:18px}
@@ -80,9 +80,9 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10
 @keyframes slide{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ribbon{overflow-x:auto}}
 .strip{background:var(--blk);color:var(--onblk)}
-.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:18px 32px}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 32px}
 .strip h3{margin:0 0 2px;font-size:13px;font-weight:500;opacity:.7}
-.strip p{margin:0;font-size:16px;font-weight:700;line-height:1.4}
+.strip p{margin:0;font-size:15px;font-weight:700;line-height:1.4}
 .pricegrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);align-items:start}
 .measure{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
 .mfig{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;align-items:end}
@@ -181,7 +181,7 @@ footer .logo{font-size:34px}
 .small{font-size:13px;color:var(--mute)}
 @media(max-width:900px){.hgrid,.pricegrid,.cgrid,.mgrid,.dep{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.result{position:static}.hero{background:linear-gradient(160deg,var(--yel) 0 55%,var(--bg) 55%)}.iggrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:900px){.opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.links{display:none}.ex{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr);gap:12px}.m3{gap:6px}.pairs{gap:8px}th,td{padding:10px 6px}td{font-size:16px}th{font-size:13px}.steps{grid-template-columns:minmax(0,1fr)}.hgrid{display:flex;flex-direction:column-reverse}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.dot{width:40px;height:40px;font-size:13px}}
+@media(max-width:600px){.strip.band{padding-block:14px!important}.strip .wrap{grid-template-columns:minmax(0,1fr);gap:0}.strip .wrap>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid rgb(255 255 255/.12)}.strip .wrap>div:last-child{border:0}.strip h3{margin:0;font-size:13px}.strip p{font-size:14px;text-align:right}.links{display:none}.ex{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr);gap:12px}.m3{gap:6px}.pairs{gap:8px}th,td{padding:10px 6px}td{font-size:16px}th{font-size:13px}.steps{grid-template-columns:minmax(0,1fr)}.hgrid{display:flex;flex-direction:column-reverse}.iggrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.dot{width:40px;height:40px;font-size:13px}}
 @media(prefers-reduced-motion:no-preference){.total{transition:color .2s}.total.flash{color:#fff38d}}
 </style>
 </head>
@@ -234,7 +234,6 @@ footer .logo{font-size:34px}
   <div><h3 data-t="s1h">いちばん人気のサイズ</h3><p><span class="num">5〜10cm</span></p></div>
   <div><h3 data-t="s2h">ブラック＆グレー</h3><p data-t="s2p">カラーより約15%低い料金</p></div>
   <div><h3 data-t="s3h">デポジット</h3><p><span class="num">¥10,000</span> <span data-t="s3p">（料金から差引）</span></p></div>
-  <div><h3 data-t="s4h">アフターケア</h3><p data-t="p4">タッチアップ1回無料</p></div>
 </div></section>
 
 <section class="band" id="price"><div class="wrap">
