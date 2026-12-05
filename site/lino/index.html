@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lino Pet Tattoo 料金</title>
+<meta name="description" content="東京・新御徒町のペットタトゥー専門アーティスト Lino（KANELI TATTOO）の料金・ご案内">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Pinyon+Script&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE tender and elegant: a memorial-portrait studio's printed price card, quiet and warm
+   IDEA the artist's own flyer — deep cocoa field, tall serif "PET TATTOO" crossed by a gold script line
+   PICTURE the cat-on-arm photo as the hero, then real pets posing beside their tattoos
+   COLOUR cocoa #3b2f27 bands, warm linen ground, gold #a8844f accent only for script and prices
+   TYPE Cormorant Garamond + Pinyon Script for the mark and figures, Shippori Mincho headings, Zen Kaku Gothic body
+   LAYOUT laptop: mark and facts left of the hero photo; phone: mark, photo, facts, then price card and calculator */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4ede6,#16110d);--ink:light-dark(#2b221c,#efe5da);--mute:light-dark(#6e6156,#b5a797);
+--cocoa:light-dark(#3b2f27,#241c16);--on:#f3eadf;--onmute:#c9b9a8;--gold:light-dark(#9c7744,#d4b07a);--goldl:#d9b67e;
+--card:light-dark(#ebe2d8,#211a15);--line:light-dark(#d8ccbf,#3a3029);--paper:light-dark(#fffaf5,#1c1612)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+html[data-lang=ko]{word-break:keep-all}
+html[data-lang=ko] body{font-family:"Noto Sans KR","Zen Kaku Gothic New",sans-serif}
+html[data-lang=zh] body{font-family:"Noto Sans SC","Zen Kaku Gothic New",sans-serif}
+html[data-lang=tw] body{font-family:"Noto Sans TC","Zen Kaku Gothic New",sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.price,.total,.steps li::before,.ltab b,.rows b,.seg em,h2,h3{font-variant-numeric:lining-nums!important}
+h2,h3,.serif{font-family:"Cormorant Garamond","Shippori Mincho","Noto Serif KR",serif}
+h2{font-size:clamp(26px,3vw,38px);font-weight:700;line-height:1.2;margin:0 0 8px;text-wrap:balance;letter-spacing:.02em}
+.sub{color:var(--mute);margin:0 0 26px;max-width:44em}
+.num{font-family:"Cormorant Garamond",serif;font-weight:600;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.script{font-family:"Pinyon Script",cursive;color:var(--gold);font-weight:400}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10px max(5vw,16px)}
+.logo{font:600 21px/1 "Cormorant Garamond",serif;letter-spacing:.18em;text-decoration:none;margin-right:auto;text-transform:uppercase}
+.logo span{font:400 22px "Pinyon Script",cursive;letter-spacing:0;text-transform:none;color:var(--gold);margin-left:6px}
+.links{display:flex;gap:16px;font-size:14px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:8px 0}.links a:hover{color:var(--gold)}
+.lang{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.lang button{font:500 13px "Zen Kaku Gothic New",sans-serif;border:0;background:none;color:var(--ink);padding:6px 10px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--cocoa);color:var(--on)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--goldl);color:#2b221c;text-decoration:none;font-weight:700;font-size:14px}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:none;color:inherit;border:1px solid currentColor}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 80% 10%,#5a473a 0,var(--cocoa) 60%);color:var(--on);padding-bottom:0}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:end}
+.mark{margin:0;display:flex;flex-direction:column}
+.mark i{order:-1;font:400 clamp(30px,3.6vw,46px)/1.1 "Pinyon Script",cursive;color:var(--goldl);font-style:normal;margin:0 0 clamp(10px,1.4vw,18px) .08em}
+.mark b{font:500 clamp(64px,9.6vw,136px)/.9 "Cormorant Garamond",serif;letter-spacing:.03em;color:#e2d5c6;text-transform:uppercase}
+.mark b+b{color:#bfae9b}
+.tag{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:clamp(22px,2.6vw,32px) 0 0;font:500 14px/1.5 "Zen Kaku Gothic New","Noto Sans KR",sans-serif;letter-spacing:.14em;color:var(--onmute)}
+.tag::before{content:"";width:40px;height:1px;background:var(--goldl)}
+.tag span+span{padding-left:14px;border-left:1px solid #6b584a}
+.lead{font:700 clamp(20px,2vw,26px)/1.5 "Shippori Mincho","Noto Serif KR",serif;margin:clamp(22px,3vw,34px) 0 10px}
+.intro{color:var(--onmute);max-width:34em;margin:0 0 18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.facts li{border:1px solid #6b584a;border-radius:999px;padding:3px 13px;font-size:13px}
+.hpic{position:relative;align-self:stretch;display:flex;align-items:flex-end;justify-content:center}
+.hpic img{width:100%;max-width:440px;max-height:560px;object-fit:cover;object-position:center top;border-radius:220px 220px 0 0}
+.hpic .script{position:absolute;right:4%;bottom:8%;font-size:clamp(28px,3vw,40px);color:var(--goldl);text-shadow:0 2px 10px rgb(0 0 0/.5)}
+.notice{background:#2a211b;color:var(--on);font-size:14px}
+.notice .wrap{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;padding:12px max(5vw,16px)}
+.notice b{color:var(--goldl);font-weight:700}
+/* with them */
+.with{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.with figure{margin:0}
+.with img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.with figcaption{margin-top:6px;font-size:14px;color:var(--mute)}
+.with figcaption .script{font-size:22px;margin-right:6px}
+/* spec card */
+.sgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.spec{background:var(--cocoa);color:var(--on);border-radius:22px;padding:clamp(22px,3.4vw,40px)}
+.spec h3{margin:0;font:700 20px "Shippori Mincho","Noto Serif KR",serif;letter-spacing:.12em;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.spec h3 small{font:400 14px "Zen Kaku Gothic New",sans-serif;letter-spacing:.05em;color:var(--onmute)}
+.price{font:600 clamp(52px,7vw,84px)/1 "Cormorant Garamond",serif;color:var(--goldl);margin:14px 0 18px;white-space:nowrap}
+.price small{font-size:.32em;color:var(--onmute);margin-left:6px}
+.spec dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:0 24px;border-top:1px solid #5d4b3e}
+.spec dt,.spec dd{margin:0;padding:13px 0;border-bottom:1px solid #4d3e33}
+.spec dl{grid-template-columns:7.5em 1fr!important;gap:0!important}
+.spec dd{padding-left:12px!important}
+.spec dt{color:var(--onmute);font-size:14px;letter-spacing:.1em}
+.spec dd{font-weight:500}
+.sside{display:grid;gap:14px}
+.sside img{width:100%;border-radius:16px;aspect-ratio:9/4;object-fit:cover}
+.paw{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;background:var(--card);border-radius:16px;padding:12px}
+.paw img{width:96px;height:96px;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.paw h3{margin:0;font-size:19px}
+.paw p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+/* lettering */
+.lgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.ltab{list-style:none;margin:0;padding:clamp(22px,3vw,32px) clamp(22px,3.4vw,40px);background:var(--paper);border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:1fr auto 1.2em;row-gap:18px;align-items:baseline}
+.ltab li{display:contents}
+.ltab span{font-size:16px}
+.ltab b{font:600 22px/1 "Cormorant Garamond",serif;color:var(--gold);white-space:nowrap;text-align:right;font-variant-numeric:lining-nums tabular-nums}
+.ltab i{font-style:normal;color:var(--gold);font-size:15px;padding-left:4px}
+.lfoot{margin:14px 0 0;font-size:13px;color:var(--mute)}
+.small{font-size:13px;color:var(--mute)}
+.lex{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.lex figure{margin:0}
+.lex img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.lex figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.gal a{display:block;overflow:hidden;border-radius:10px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s}
+.gal a:hover img{transform:scale(1.05)}
+.ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}
+.ghead .sub{margin:0}
+.ghead .btn{background:var(--cocoa);color:var(--on)}
+/* calculator */
+.calc{background:var(--card)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.panel{background:var(--paper);border-radius:20px;padding:clamp(18px,2.6vw,30px)}
+fieldset{border:0;margin:0 0 20px;padding:0}fieldset:last-child{margin:0}
+legend{font-weight:700;margin-bottom:8px;font-size:15px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0}
+.seg label>span{display:inline-flex;align-items:center;gap:6px;min-height:44px;min-width:44px;justify-content:center;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-size:14px;background:var(--paper)}
+.lseg{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.lseg label>span{width:100%;justify-content:space-between;padding:0 16px}
+.seg em small{display:inline-block;width:1.1em;font-size:.8em;text-align:right}
+.seg em{font-style:normal;color:var(--gold);font-family:"Cormorant Garamond",serif;font-weight:700;font-size:16px;white-space:nowrap}
+.seg input:checked+span{background:var(--cocoa);color:var(--on);border-color:var(--cocoa)}
+.seg input:checked+span em{color:var(--goldl)}
+.seg input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.result{position:sticky;top:84px;background:var(--cocoa);color:var(--on);border-radius:20px;padding:clamp(20px,3vw,32px)}
+.result h3{margin:0;font:500 15px "Zen Kaku Gothic New",sans-serif;color:var(--onmute)}
+.total{font:600 clamp(42px,5vw,60px)/1.05 "Cormorant Garamond",serif;color:var(--goldl);margin:6px 0 16px;white-space:nowrap}
+.total small{font-size:.5em}
+.rows{list-style:none;margin:0 0 16px;padding:0;font-size:14px}
+.rows li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #5d4b3e}
+.rows b small{display:inline-block;width:1.1em;font-size:.8em;text-align:right}
+.rows b{font:600 18px "Cormorant Garamond",serif;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.note{font-size:13px;color:var(--onmute);margin:0 0 6px}
+/* booking */
+.steps{list-style:none;margin:0 0 44px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 24px;counter-reset:s}
+.steps li{counter-increment:s;border-top:1px solid var(--line);padding-top:14px;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:baseline}
+.steps li::before{content:counter(s);grid-row:span 2;font:600 30px/1 "Cormorant Garamond",serif;color:var(--gold)}
+.steps h3{margin:0;font:700 16px/1.4 "Shippori Mincho","Noto Serif KR",serif}
+.steps p{margin:2px 0 0;font-size:14px;line-height:1.5;color:var(--mute)}
+.info{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
+.info h3{margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line);font:700 19px "Shippori Mincho","Noto Serif KR",serif}
+.info p{margin:0 0 8px}
+.payl{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:8px}
+.payl li{background:var(--card);border-radius:12px;padding:10px 14px;font-weight:700}
+.badge{display:inline-block;background:var(--cocoa);color:var(--goldl);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
+.addr{font-weight:700;font-size:17px}
+.copy{font:500 13px "Zen Kaku Gothic New",sans-serif;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:0 14px;min-height:38px;cursor:pointer;margin-right:6px}
+.lino img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.lino p{margin:8px 0 0;font-size:14px;color:var(--mute)}
+footer{background:var(--cocoa);color:var(--on)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer .logo{font-size:30px}
+footer .small{color:var(--onmute)}
+@media(max-width:900px){.hgrid,.sgrid,.lgrid,.cgrid{grid-template-columns:minmax(0,1fr)}.info{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.lino{grid-column:1/-1}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.result{position:static}.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.with{grid-template-columns:repeat(2,minmax(0,1fr))}.hpic img{max-height:440px}}
+@media(max-width:600px){.lseg{grid-template-columns:minmax(0,1fr)}.links{display:none}.info{grid-template-columns:minmax(0,1fr)}.steps{gap:18px 16px}.gal{gap:4px}.with{gap:8px}.lex{gap:6px}.ltab li{padding:13px 14px}.spec dl{gap:0 14px}}
+@media(prefers-reduced-motion:no-preference){.total.flash{animation:fl .35s}}
+@keyframes fl{from{opacity:.4}}
+.with img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.faces{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.faces img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 40%;border-radius:12px}
+.rules{display:grid;gap:10px}
+.rule{background:var(--card);border-radius:14px;padding:14px 18px;border-left:3px solid var(--gold)}
+.rule h3{margin:0;font:700 17px/1.4 "Shippori Mincho","Noto Serif KR",serif}
+.rule p{margin:4px 0 0;font-size:14px;line-height:1.6;color:var(--mute)}
+.lex img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.gal{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.steps{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.steps li{align-items:start!important}.steps li::before{line-height:1.1!important}
+.ghead{align-items:center!important}.ghead h2{margin:0}
+@media(max-width:900px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))!important}.steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:600px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))!important}.steps{grid-template-columns:minmax(0,1fr)!important;gap:0!important}.steps li{padding-block:12px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Lino<span>pet tattoo</span></a>
+  <div class="links">
+    <a href="#price" data-t="navInfo">施術詳細</a>
+    <a href="#letter" data-t="navLetter">レタリング</a>
+    <a href="#calc" data-t="navCalc">見積もり</a>
+    <a href="#booking" data-t="navBook">ご予約・アクセス</a>
+    <a href="#works" data-t="navWorks">作品</a>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="ja" aria-pressed="true">日本語</button>
+    <button type="button" data-l="en" aria-pressed="false">EN</button>
+    <button type="button" data-l="ko" aria-pressed="false">한국어</button>
+    <button type="button" data-l="zh" aria-pressed="false">简体</button>
+    <button type="button" data-l="tw" aria-pressed="false">繁體</button>
+  </div>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap hgrid">
+  <div style="padding-bottom:clamp(36px,5vw,64px)">
+    <h1 class="mark" aria-label="Pet Tattoo — Pet portrait tattoo"><b>Pet</b><b>Tattoo</b><i>Pet portrait tattoo</i></h1>
+    <p class="tag" data-t="tag"><span>東京・新御徒町</span><span>ペットタトゥー専門彫師</span></p>
+    <p class="lead" data-t="lead">写真の中のあの子を、<br>ずっと肌の上に。</p>
+    <p class="intro" data-t="intro">ペットのお顔から首元までのデザインを専門に、東京で活動している彫師のLinoです。毛並みや瞳の光まで、モノクロで繊細に描きます。</p>
+    <ul class="facts"><li data-t="f1">お顔〜首元のデザイン</li><li data-t="f2">施術部位：腕・脚</li><li data-t="f3">最寄り駅：新御徒町駅</li></ul>
+    <a class="btn" href="https://www.instagram.com/kaneli_tattoo/" target="_blank" rel="noopener" data-t="cta">InstagramのDMで相談する</a>
+  </div>
+  <div class="hpic"><img src="img/hero-cat.jpg" alt="Cat portrait tattoo on an upper arm" width="504" height="790"></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <div class="with">
+    <img src="img/yume.jpg" alt="Dog beside its portrait tattoo" loading="lazy">
+    <img src="img/manan.jpg" alt="Dog beside its portrait tattoo" loading="lazy">
+    <img src="img/lana.jpg" alt="Dog beside its tattoo" loading="lazy">
+    <img src="img/manan-photo.jpg" alt="Dog photo used for a tattoo" loading="lazy">
+  </div>
+</div></section>
+
+<section class="band" id="price" style="padding-top:0"><div class="wrap sgrid">
+  <div class="spec">
+    <h3><span data-t="sH">施術詳細</span><small data-t="sPer">1匹あたり</small></h3>
+    <div class="price">¥55,000</div>
+    <dl id="spec"></dl>
+  </div>
+  <div class="sside">
+    <h2 data-t="pH">お顔から首元までのデザインが専門です</h2>
+    <p class="sub" style="margin:0" data-t="pSub">毛並みや表情を細かく描き込むため、お顔周りに絞って制作しています。5cm前後のモノクロで、1匹あたり55,000円です。</p>
+    <div class="faces"><img src="img/g12.jpg" alt="Dog face tattoo" loading="lazy"><img src="img/g09.jpg" alt="Dog face tattoo" loading="lazy"><img src="img/g04.jpg" alt="Dog face tattoo" loading="lazy"></div>
+    <div class="rules">
+      <div class="rule"><h3 data-t="partH">施術部位は腕・脚のみ</h3><p data-t="partP">その他の部位には施術しておりません。</p></div>
+      <div class="rule"><h3 data-t="bodyH">全身のデザインはご相談</h3><p data-t="bodyP">現在、全身のデザインは受け付けておりませんが、写真の画角によっては可能な場合があります。ご希望の方はDMでご相談ください。</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="letter" style="padding-top:0"><div class="wrap lgrid">
+  <div>
+    <h2 data-t="lH">お名前や日付も添えられます</h2>
+    <p class="sub" data-t="lSub">シンプルな筆記体のレタリング料金です。</p>
+    <ul class="ltab" id="ltab"></ul>
+    <p class="lfoot" data-t="lNote">〜 はデザイン・文字数により変動します。</p>
+  </div>
+  <div class="lex">
+    <img src="img/g10.jpg" alt="Dog tattoo with a name" loading="lazy">
+    <img src="img/g06.jpg" alt="Two cats tattoo with a date" loading="lazy">
+    <img src="img/g16.jpg" alt="Dog tattoo with a name" loading="lazy">
+  </div>
+</div></section>
+
+<section class="band" id="works" style="padding-top:0"><div class="wrap">
+  <div class="ghead">
+    <h2 data-t="gH">作品ギャラリー</h2>
+    <a class="btn" href="https://www.instagram.com/kaneli_tattoo/" target="_blank" rel="noopener"><span>@kaneli_tattoo</span></a>
+  </div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="calc band" id="calc"><div class="wrap">
+  <h2 data-t="cH">見積もりしてみる</h2>
+  <p class="sub" data-t="cSub">ペットの数とレタリングを選ぶと、目安の料金がわかります。</p>
+  <div class="cgrid">
+    <form class="panel" id="cf">
+      <fieldset><legend data-t="lPets">ペットの数（1日2匹まで）</legend><div class="seg">
+        <label><input type="radio" name="n" id="n1" value="1" checked><span class="num" style="font-size:18px">1</span></label>
+        <label><input type="radio" name="n" id="n2" value="2"><span class="num" style="font-size:18px">2</span></label>
+      </div></fieldset>
+      <div id="lsets"></div>
+    </form>
+    <div class="result" aria-live="polite">
+      <h3 data-t="rH">目安の料金</h3>
+      <div class="total" id="tot"></div>
+      <ul class="rows" id="rows"></ul>
+      <p class="note" data-t="rDep">お支払いは施術当日、現金またはPayPayで。予約金は不要です。</p>
+      <p class="note" data-t="rNote">あくまで目安です。正確な料金はデザイン確認後にご案内します。</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="booking"><div class="wrap">
+  <h2 data-t="bH">ご予約の流れ</h2>
+  <p class="sub" data-t="bSub">まず日程を決めて、施術日が近づいたらデザインを作成・確認します。</p>
+  <ol class="steps">
+    <li><h3 data-t="b1h">日程を決める</h3><p data-t="b1p">DMでご希望の日にちを</p></li>
+    <li><h3 data-t="b2h">写真を送る</h3><p data-t="b2p">ペットのお写真を</p></li>
+    <li><h3 data-t="b3h">デザイン決定</h3><p data-t="b3p">施術日が近づいたら作成・確認</p></li>
+    <li><h3 data-t="b4h">施術</h3><p data-t="b4p">1匹 約3〜4時間</p></li>
+    <li><h3 data-t="b5h">お支払い</h3><p data-t="b5p">現金 / PayPay</p></li>
+  </ol>
+  <div class="info">
+    <div>
+      <h3 data-t="payH">お支払い方法</h3>
+      <ul class="payl"><li data-t="cash">現金</li><li>PayPay</li></ul>
+      <p class="small" data-t="noDep">予約金は不要です。</p>
+    </div>
+    <div>
+      <h3 data-t="accH">アクセス</h3>
+      <p class="addr" data-t="sta">最寄り駅：新御徒町駅</p>
+    </div>
+    <div class="lino"><img src="img/lino.jpg" alt="Lino in the studio" loading="lazy"></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><a class="logo" href="#top">Lino<span>pet tattoo</span></a>
+    <p class="small" style="margin:6px 0 0" data-t="foot">KANELI TATTOO ／ 最寄り駅：新御徒町駅</p></div>
+  <a class="btn" href="https://www.instagram.com/kaneli_tattoo/" target="_blank" rel="noopener">Instagram @kaneli_tattoo</a>
+</div></footer>
+
+<script>
+{
+const LANGS=['ja','en','ko','zh','tw'];
+const T={
+navInfo:['施術詳細','Details','시술 안내','施术详情','施作詳情'],
+navLetter:['レタリング','Lettering','레터링','文字','文字'],
+navCalc:['見積もり','Estimate','견적','估价','估價'],
+navBook:['ご予約・アクセス','Booking & access','예약·오시는 길','预约・交通','預約・交通'],
+navWorks:['作品','Works','작품','作品','作品'],
+tag:['<span>東京・新御徒町</span><span>ペットタトゥー専門彫師</span>','<span>Shin-Okachimachi, Tokyo</span><span>Pet portrait tattoo artist</span>','<span>도쿄 신오카치마치</span><span>반려동물 타투 전문 타투이스트</span>','<span>东京・新御徒町</span><span>宠物纹身专门纹身师</span>','<span>東京・新御徒町</span><span>寵物刺青專門刺青師</span>'],
+lead:['写真の中のあの子を、<br>ずっと肌の上に。','The one in your photos,<br>with you for good.','사진 속 그 아이를,<br>언제나 피부 위에.','把照片里的它，<br>永远留在肌肤上。','把照片裡的牠，<br>永遠留在肌膚上。'],
+intro:['ペットのお顔から首元までのデザインを専門に、東京で活動している彫師のLinoです。毛並みや瞳の光まで、モノクロで繊細に描きます。',
+ 'I\'m Lino, a Tokyo tattoo artist specialising in pet portraits from the face down to the neck. I draw every strand of fur and the light in their eyes in fine black and grey.',
+ '반려동물의 얼굴부터 목까지의 디자인을 전문으로 도쿄에서 활동하는 타투이스트 Lino입니다. 털결과 눈빛까지 모노크롬으로 섬세하게 그립니다.',
+ '我是在东京工作的纹身师 Lino，专注于宠物从脸部到颈部的设计。从毛发到眼中的光，都以黑灰细腻呈现。',
+ '我是在東京工作的刺青師 Lino，專注於寵物從臉部到頸部的設計。從毛髮到眼中的光，都以黑灰細膩呈現。'],
+f1:['お顔〜首元のデザイン','Face-to-neck portraits','얼굴~목 디자인','脸部至颈部设计','臉部至頸部設計'],
+f2:['施術部位：腕・脚','Arms & legs only','시술 부위: 팔·다리','部位：手臂・腿','部位：手臂・腿'],
+f3:['最寄り駅：新御徒町駅','Nearest station: Shin-Okachimachi','가까운 역: 신오카치마치역','最近车站：新御徒町站','最近車站：新御徒町站'],
+cta:['InstagramのDMで相談する','Ask via Instagram DM','인스타그램 DM으로 상담하기','通过 Instagram 私信咨询','透過 Instagram 私訊諮詢'],
+sH:['施術詳細','Details','시술 안내','施术详情','施作詳情'],
+sPer:['1匹あたり','per pet','1마리 기준','每只','每隻'],
+pH:['お顔から首元までのデザインが専門です','I specialise in the face, down to the neck','얼굴부터 목까지의 디자인이 전문입니다','专注于脸部至颈部的设计','專注於臉部至頸部的設計'],
+pSub:['毛並みや表情を細かく描き込むため、お顔周りに絞って制作しています。5cm前後のモノクロで、1匹あたり55,000円です。',
+ 'To capture fur and expression in fine detail, I focus on the face. About 5cm in black and grey, ¥55,000 per pet.',
+ '털결과 표정을 섬세하게 담기 위해 얼굴 주변에 집중해 작업합니다. 5cm 전후의 모노크롬으로, 1마리당 55,000엔입니다.',
+ '为了细致呈现毛发与表情，专注于脸部周围。约5cm的黑灰作品，每只55,000日元。',
+ '為了細緻呈現毛髮與表情，專注於臉部周圍。約5cm的黑灰作品，每隻55,000日圓。'],
+partH:['施術部位は腕・脚のみ','Arms and legs only','시술 부위는 팔·다리만 가능','仅限手臂・腿部','僅限手臂・腿部'],
+partP:['その他の部位には施術しておりません。','I don\'t tattoo other areas.','그 외 부위는 시술하지 않습니다.','其他部位不提供纹身。','其他部位不提供刺青。'],
+bodyH:['全身のデザインはご相談','Full body: ask first','전신 디자인은 상담','全身设计请先咨询','全身設計請先諮詢'],
+bodyP:['現在、全身のデザインは受け付けておりませんが、写真の画角によっては可能な場合があります。ご希望の方はDMでご相談ください。',
+ 'Full-body designs aren\'t offered at the moment, but some photo angles may work. If you\'d like one, ask me by DM.',
+ '현재 전신 디자인은 받지 않지만, 사진 구도에 따라 가능한 경우도 있습니다. 원하시는 분은 DM으로 상담해 주세요.',
+ '目前不接受全身设计，但视照片角度有时可以。如有需要请私信咨询。',
+ '目前不接受全身設計，但視照片角度有時可以。如有需要請私訊諮詢。'],
+kDesign:['デザイン','Design','디자인','设计','設計'],kSize:['基本サイズ','Size','기본 사이즈','基本尺寸','基本尺寸'],kColor:['カラー','Colour','컬러','颜色','顏色'],kPart:['施術部位','Placement','시술 부위','部位','部位'],kTime:['所要時間','Time','소요 시간','所需时间','所需時間'],kMax:['最大匹数','Per day','최대 마리 수','每日上限','每日上限'],
+vDesign:['お顔〜首元まで','Face down to the neck','얼굴~목까지','脸部至颈部','臉部至頸部'],vSize:['5cm前後','About 5cm','5cm 전후','约5cm','約5cm'],vColor:['モノクロ','Black & grey','모노크롬','黑灰','黑灰'],vPart:['腕・脚のみ','Arms & legs only','팔·다리만','仅手臂・腿','僅手臂・腿'],vTime:['3〜4時間','3–4 hours','3~4시간','3〜4小时','3〜4小時'],vMax:['1日2匹まで','Up to 2 pets','하루 2마리까지','每天最多2只','每天最多2隻'],
+lH:['お名前や日付も添えられます','Add a name or a date','이름이나 날짜도 넣을 수 있어요','也可以加上名字或日期','也可以加上名字或日期'],
+lSub:['シンプルな筆記体のレタリング料金です。','Lettering prices for a simple script.','심플한 필기체 레터링 가격입니다.','以下为简单手写体的文字价格。','以下為簡單手寫體的文字價格。'],
+lNote:['〜 はデザイン・文字数により変動します。','〜 means the price varies with the design and number of letters.','〜 표시는 디자인·글자 수에 따라 달라집니다.','〜 表示价格依设计与字数而变动。','〜 表示價格依設計與字數而變動。'],
+L1:['お名前／日付','Name or date','이름 / 날짜','名字／日期','名字／日期'],L2:['お名前＋日付','Name + date','이름 + 날짜','名字＋日期','名字＋日期'],L3:['その他フォント','Other fonts','다른 폰트','其他字体','其他字體'],L4:['英文','English sentence','영어 문장','英文句子','英文句子'],
+gH:['作品ギャラリー','Gallery','작품 갤러리','作品集','作品集'],
+cH:['見積もりしてみる','Try an estimate','견적 계산해 보기','试算一下','試算一下'],
+cSub:['ペットの数とレタリングを選ぶと、目安の料金がわかります。','Choose the number of pets and lettering to see an estimate.','반려동물 수와 레터링을 고르면 예상 금액을 알 수 있어요.','选择宠物数量与文字，即可看到参考费用。','選擇寵物數量與文字，即可看到參考費用。'],
+lPets:['ペットの数（1日2匹まで）','Number of pets (up to 2 a day)','반려동물 수 (하루 2마리까지)','宠物数量（每天最多2只）','寵物數量（每天最多2隻）'],
+lLet:['のレタリング',' – lettering',' 레터링','的文字','的文字'],
+none:['なし','None','없음','无','無'],
+rH:['目安の料金','Estimated price','예상 금액','参考费用','參考費用'],
+rBase:['施術料金','Tattoo','시술비','纹身费用','刺青費用'],
+rLet:['レタリング','Lettering','레터링','文字','文字'],
+rDep:['お支払いは施術当日、現金またはPayPayで。予約金は不要です。','Pay on the day in cash or by PayPay. No deposit needed.','결제는 시술 당일 현금 또는 PayPay로. 예약금은 없습니다.','当天以现金或 PayPay 支付，无需定金。','當天以現金或 PayPay 支付，無需訂金。'],
+rNote:['あくまで目安です。正確な料金はデザイン確認後にご案内します。','A guide only; the final price is confirmed with the design.','어디까지나 예상 금액입니다. 정확한 금액은 디자인 확인 후 안내드립니다.','仅供参考。准确费用将在确认设计后告知。','僅供參考。準確費用將在確認設計後告知。'],
+bH:['ご予約の流れ','How to book','예약 방법','预约流程','預約流程'],
+bSub:['まず日程を決めて、施術日が近づいたらデザインを作成・確認します。','We fix the date first; the design is made and confirmed as the day approaches.','먼저 날짜를 정하고, 시술일이 다가오면 디자인을 제작·확인합니다.','先确定日期，临近纹身日时再制作并确认设计。','先確定日期，臨近刺青日時再製作並確認設計。'],
+b1h:['日程を決める','Pick a date','날짜 정하기','确定日期','確定日期'],
+b1p:['DMでご希望の日にちを','Send your preferred date by DM','DM으로 희망 날짜를','私信告知希望日期','私訊告知希望日期'],
+b2h:['写真を送る','Send photos','사진 보내기','发送照片','傳送照片'],
+b2p:['ペットのお写真を','Photos of your pet','반려동물 사진을','宠物照片','寵物照片'],
+b3h:['デザイン決定','Design','디자인 결정','确定设计','確定設計'],
+b3p:['施術日が近づいたら作成・確認','Made and confirmed near the day','시술일이 다가오면 제작·확인','临近纹身日制作并确认','臨近刺青日製作並確認'],
+b4h:['施術','Tattoo','시술','纹身','刺青'],
+b4p:['1匹 約3〜4時間','About 3–4 h per pet','1마리 약 3~4시간','每只约3〜4小时','每隻約3〜4小時'],
+b5h:['お支払い','Payment','결제','付款','付款'],
+b5p:['現金 / PayPay','Cash / PayPay','현금 / PayPay','现金 / PayPay','現金 / PayPay'],
+payH:['お支払い方法','Payment','결제 방법','付款方式','付款方式'],
+cash:['現金','Cash','현금','现金','現金'],
+noDep:['予約金は不要です。','No deposit needed.','예약금은 없습니다.','无需定金。','無需訂金。'],
+accH:['アクセス','Access','오시는 길','交通','交通'],
+sta:['最寄り駅：新御徒町駅','Nearest station: Shin-Okachimachi','가까운 역: 신오카치마치역','最近车站：新御徒町站','最近車站：新御徒町站'],
+foot:['KANELI TATTOO ／ 最寄り駅：新御徒町駅','KANELI TATTOO / Nearest station: Shin-Okachimachi, Tokyo','KANELI TATTOO / 가까운 역: 도쿄 신오카치마치역','KANELI TATTOO ／ 最近车站：新御徒町站','KANELI TATTOO ／ 最近車站：新御徒町站']
+};
+const nth=[n=>n+'匹目',n=>(n===1?'1st':'2nd')+' pet',n=>n+'번째 아이',n=>'第'+n+'只',n=>'第'+n+'隻'];
+let li=0;
+const tr=k=>T[k]?T[k][li]:k;
+const PRICE=55000;
+const LET=[{k:'none',v:0},{k:'L1',v:4000},{k:'L2',v:7000},{k:'L3',v:5000,up:1},{k:'L4',v:8000,up:1}];
+const SPEC=[['kDesign','vDesign'],['kSize','vSize'],['kColor','vColor'],['kPart','vPart'],['kTime','vTime'],['kMax','vMax']];
+const yen=n=>'¥'+n.toLocaleString('ja-JP');
+const $=id=>document.getElementById(id);
+const f=$('cf');
+
+const GAL=[1,2,4,5,7,8,9,10,11,12,14,15];
+$('gal').innerHTML=GAL.map(i=>`<a href="https://www.instagram.com/kaneli_tattoo/" target="_blank" rel="noopener"><img src="img/g${String(i).padStart(2,'0')}.jpg" alt="Pet tattoo by Lino" loading="lazy"></a>`).join('');
+
+const render=()=>{
+  $('spec').innerHTML=SPEC.map(s=>`<dt>${tr(s[0])}</dt><dd>${tr(s[1])}</dd>`).join('');
+  $('ltab').innerHTML=LET.slice(1).map(l=>`<li><span>${tr(l.k)}</span><b>+${yen(l.v)}</b><i>${l.up?'〜':''}</i></li>`).join('');
+  const n=+f.n.value,keep=[0,1].map(i=>f['l'+i]?f['l'+i].value:'0');
+  $('lsets').innerHTML=Array.from({length:n},(_,p)=>`<fieldset><legend>${nth[li](p+1)}${tr('lLet')}</legend><div class="seg lseg">${LET.map((l,i)=>`<label><input type="radio" name="l${p}" id="l${p}-${i}" value="${i}"${String(i)===keep[p]?' checked':''}><span>${tr(l.k)}${l.v?` <em>+${yen(l.v)}<small>${l.up?'〜':''}</small></em>`:''}</span></label>`).join('')}</div></fieldset>`).join('');
+};
+const calc=()=>{
+  const n=+f.n.value;let sum=PRICE*n,up=false;
+  const r=[[`${tr('rBase')} <span class="num">(${yen(PRICE)} × ${n})</span>`,yen(PRICE*n)+'<small></small>']];
+  for(let p=0;p<n;p++){const l=LET[+f['l'+p].value];if(l.v){sum+=l.v;up=up||!!l.up;r.push([`${nth[li](p+1)}・${tr('rLet')}`,'+'+yen(l.v)+'<small>'+(l.up?'〜':'')+'</small>']);}}
+  $('tot').innerHTML=yen(sum)+(up?'<small>〜</small>':'');
+  $('rows').innerHTML=r.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('');
+  const t=$('tot');t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash');
+};
+f.addEventListener('change',e=>{if(e.target.name==='n')render();calc();});
+
+const setLang=l=>{
+  li=Math.max(0,LANGS.indexOf(l));
+  const h=document.documentElement;h.dataset.lang=LANGS[li];h.lang=['ja','en','ko','zh-Hans','zh-Hant'][li];
+  document.querySelectorAll('[data-t]').forEach(el=>{el.innerHTML=tr(el.dataset.t);});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===LANGS[li]));
+  render();calc();
+  try{localStorage.setItem('lino-lang',LANGS[li])}catch(e){}
+};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let saved=null;try{saved=localStorage.getItem('lino-lang')}catch(e){}
+const nl=(navigator.language||'ja').toLowerCase();
+setLang(saved||(nl.startsWith('ko')?'ko':/^zh-(tw|hk|mo|hant)/.test(nl)?'tw':nl.startsWith('zh')?'zh':nl.startsWith('ja')?'ja':'en'));
+
+}
+</script>
+</body>
+</html>
