@@ -119,8 +119,8 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10
 .panel .sizer{padding:16px 18px 6px;margin-bottom:18px}
 .panel .sizer .hint{margin:2px 0 10px}
 .rwrap,.szwarn{-webkit-user-select:none;user-select:none}
-.szwarn{pointer-events:none;margin:0 0 10px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--red);font-weight:700;font-size:14px}
-.szwarn[hidden]{display:none}
+.szwarn{pointer-events:none;margin:0;padding:0 14px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;border-radius:12px;background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--red);font-weight:700;font-size:14px}
+.szwarn.on{margin:0 0 10px;padding:10px 14px;max-height:120px;opacity:1;visibility:visible}
 .panel .sizer .hint.szmin{margin-top:-6px;color:var(--ink);font-weight:600}
 .szprice{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--bg);border-radius:12px;padding:10px 14px;margin:4px 0 8px}
 .szprice span{font-size:14px;font-weight:500}
@@ -345,7 +345,7 @@ footer .logo{font-size:34px}
       <fieldset class="sizer"><legend class="vh" data-t="lSize">サイズ（長い方の辺）</legend>
         <div class="szhead"><span data-t="lSize">サイズ（長い方の辺）</span><div class="sznow"><b class="num" id="szv2">7</b><small>cm</small></div></div>
         <div class="rwrap"><input type="range" class="rng" id="szr2" min="1" max="20" step="0.5" value="7" aria-label="Size (cm)"><div class="ticks" id="ticks2"></div></div>
-        <p class="szwarn" id="szwarn" data-t="szWarn" hidden>お顔のデザインは最小3cm以上から施術可能です。</p>
+        <p class="szwarn" id="szwarn" data-t="szWarn" aria-live="polite">お顔のデザインは最小3cm以上から施術可能です。</p>
         <div class="szprice"><span data-t="rBase">基本料金</span><b class="num" id="szp"></b></div>
         <p class="hint" data-t="slHint">だいたいの大きさを選んでください。正確なサイズは施術当日に一緒に決めます。</p>
         <p class="hint szmin" data-t="szMin">ペットのお顔は最低3cm以上が必要です（体を含むデザインの場合も同じです）。</p>
@@ -564,7 +564,7 @@ const calc=()=>{
   szr2.max=st==='paw'?10:20;
   if(st==='paw'&&size>10){size=10;}
   szr2.value=size;paint(szr2);$('szv2').textContent=fmt(size);
-  $('szwarn').hidden=!(st!=='paw'&&size<3);
+  $('szwarn').classList.toggle('on',st!=='paw'&&size<3);
   const n=+f.n.value,base=PRICE[st](size);$('szp').textContent=yen(base);
   const r=[[`${tr('rBase')} <span class="num">(${fmt(size)}cm)</span>`,base,base]];
   let lo=base,hi=base;
