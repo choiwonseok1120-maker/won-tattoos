@@ -118,6 +118,7 @@ nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .panel .sizer{padding:16px 18px 6px;margin-bottom:18px}
 .panel .sizer .hint{margin:2px 0 10px}
+.panel .sizer .hint.szmin{margin-top:-6px;color:var(--ink);font-weight:600}
 .szprice{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--bg);border-radius:12px;padding:10px 14px;margin:4px 0 8px}
 .szprice span{font-size:14px;font-weight:500}
 .szprice b{font-size:24px;font-weight:700}
@@ -343,6 +344,7 @@ footer .logo{font-size:34px}
         <div class="rwrap"><input type="range" class="rng" id="szr2" min="1" max="20" step="0.5" value="7" aria-label="Size (cm)"><div class="ticks" id="ticks2"></div></div>
         <div class="szprice"><span data-t="rBase">基本料金</span><b class="num" id="szp"></b></div>
         <p class="hint" data-t="slHint">だいたいの大きさを選んでください。正確なサイズは施術当日に一緒に決めます。</p>
+        <p class="hint szmin" data-t="szMin">ペットのお顔は最低3cm以上が必要です（体を含むデザインの場合も同じです）。</p>
       </fieldset>
       <fieldset><legend data-t="lPets">ペットの数（1日5匹まで）</legend><div class="seg" id="pets"></div></fieldset>
       <fieldset><legend data-t="lAdd">文字・ワンポイント</legend><div class="chk" id="addons"></div></fieldset>
@@ -446,6 +448,7 @@ q2p:['デザインの修正もできるのでご安心ください。修正に�
 q3h:['アフターケア','Aftercare','관리 방법','护理方法','護理方法'],
 q3p:['ケア方法は、ご予約確定後または施術後に詳しくご案内しています。','Aftercare is explained in detail once your booking is confirmed or after the session.','관리 방법은 예약 확정 후 또는 시술 후에 자세히 안내해 드려요.','护理方法会在预约确认后或纹身后详细说明。','護理方法會在預約確認後或刺青後詳細說明。'],
 qAsk:['その他ご不明な点は、<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">InstagramのDM</a>からお気軽にお問い合わせください。','Any other questions? Just send a <a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">DM on Instagram</a>.','그 외 궁금한 점은 <a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">인스타그램 DM</a>으로 연락 주시면 안내해 드릴게요.','其他问题请通过<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">Instagram私信</a>联系，我们会为您解答。','其他問題請透過<a href="https://www.instagram.com/wontattoos/" target="_blank" rel="noopener">Instagram私訊</a>聯繫，我們會為您解答。'],
+szMin:['ペットのお顔は最低3cm以上が必要です（体を含むデザインの場合も同じです）。','The pet\'s face needs to be at least 3cm (this also applies when the body is included).','반려동물 얼굴은 최소 3cm 이상이어야 해요. (몸통을 포함하는 경우에도 마찬가지예요.)','宠物的脸部至少需要3cm以上（包含身体的设计也一样）。','寵物的臉部至少需要3cm以上（包含身體的設計也一樣）。'],
 slHint:['だいたいの大きさを選んでください。正確なサイズは施術当日に一緒に決めます。','Pick a rough size. The exact size is decided together on the day.','대략적인 크기를 골라주세요. 정확한 사이즈는 시술 당일에 함께 정해요.','请选择大概的尺寸。准确尺寸会在纹身当天一起确定。','請選擇大概的尺寸。準確尺寸會在刺青當天一起確定。'],
 pawMax:['10cmまで','Up to 10 cm','10cm까지','最大10cm','最大10cm'],
 tSize:['サイズ','Size','사이즈','尺寸','尺寸'],
