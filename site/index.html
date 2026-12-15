@@ -199,7 +199,13 @@ legend{font-weight:700;margin-bottom:6px;font-size:14px}
 .faq h3{margin:0 0 4px;font-size:15px;display:flex;gap:6px;align-items:center}
 .faq h3::before{content:"✓";color:var(--olive);font-weight:700}
 .faq p{margin:0;font-size:13.5px;color:var(--mute)}
-.cvfig{margin:0 0 4px}.cvfig img{width:100%;height:auto;border-radius:14px}.cvfig figcaption{margin-top:8px}
+.cvfig{margin:0 0 4px}.cvfig a{position:relative;display:block}.cvall img{width:100%;height:auto;border-radius:14px}.cvfig figcaption{margin-top:8px}
+.zoom{position:absolute;right:10px;top:10px;display:flex;align-items:center;gap:5px;padding:5px 11px 5px 8px;border-radius:999px;background:rgb(0 0 0/.62);color:#fff;font-size:12.5px;font-weight:700;line-height:1.3;pointer-events:none}
+.zoom svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round}
+.cvsets,.cvc2{display:none}
+@media(max-width:600px){.cvfig .cvall,.cvc1{display:none}.cvc2{display:inline}.cvsets{display:grid;gap:12px}
+.cvfig .cvset{display:grid;grid-template-columns:1fr 1fr;gap:3px;border-radius:12px;overflow:hidden;background:var(--line)}
+.cvset img{width:100%;height:auto;aspect-ratio:800/896;object-fit:cover}.cvset img.w{grid-column:1/-1;aspect-ratio:1400/784}}
 .cvgrid h3::before{content:"!";color:var(--red)}
 .cvloss{margin-top:14px;border:2px solid var(--red);border-radius:14px;padding:12px 16px;font-size:14px;background:var(--bg)}
 .cvloss ul{margin:6px 0 0;padding-left:1.2em}.cvloss li b{color:var(--red);margin-right:6px}
@@ -373,8 +379,9 @@ footer .logo{font-size:34px}
 <section class="band cv" id="coverup" style="padding-top:0"><div class="wrap">
   <h2 data-t="cvH"></h2>
   <p class="sub" data-t="cvSub"></p>
-  <figure class="cvfig"><a href="img/coverup.jpg" target="_blank" rel="noopener"><img src="img/coverup.jpg" width="2000" height="1689" alt="Pet tattoo touch-ups: original photo, other artist's work, touch-up by Won" loading="lazy"></a>
-    <figcaption class="hint" data-t="cvCap"></figcaption></figure>
+  <figure class="cvfig"><a class="cvall" href="img/coverup.jpg" target="_blank" rel="noopener"><img src="img/coverup.jpg" width="2000" height="1689" alt="Pet tattoo touch-ups: original photo, other artist's work, touch-up by Won" loading="lazy"><span class="zoom"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.5 12.5l4.5 4.5M8.5 6v5M6 8.5h5"/></svg><span data-t="cvZoom"></span></span></a>
+    <div class="cvsets"><a class="cvset" href="img/cv/1-row.jpg" target="_blank" rel="noopener"><img src="img/cv/1-pet.jpg" width="600" height="672" alt="Pet photo" loading="lazy"><img src="img/cv/1-other.jpg" width="800" height="897" alt="Another artist's work" loading="lazy"><img class="w" src="img/cv/1-won.jpg" width="1400" height="784" alt="Touch-up by Won" loading="lazy"><span class="zoom"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.5 12.5l4.5 4.5M8.5 6v5M6 8.5h5"/></svg><span data-t="cvZoom"></span></span></a><a class="cvset" href="img/cv/2-row.jpg" target="_blank" rel="noopener"><img src="img/cv/2-pet.jpg" width="600" height="672" alt="Pet photo" loading="lazy"><img src="img/cv/2-other.jpg" width="800" height="897" alt="Another artist's work" loading="lazy"><img class="w" src="img/cv/2-won.jpg" width="1400" height="784" alt="Touch-up by Won" loading="lazy"><span class="zoom"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.5 12.5l4.5 4.5M8.5 6v5M6 8.5h5"/></svg><span data-t="cvZoom"></span></span></a><a class="cvset" href="img/cv/3-row.jpg" target="_blank" rel="noopener"><img src="img/cv/3-pet.jpg" width="600" height="672" alt="Pet photo" loading="lazy"><img src="img/cv/3-other.jpg" width="800" height="897" alt="Another artist's work" loading="lazy"><img src="img/cv/3-won.jpg" width="800" height="896" alt="Touch-up by Won" loading="lazy"><img src="img/cv/3-healed.jpg" width="800" height="896" alt="Healed" loading="lazy"><span class="zoom"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.5 12.5l4.5 4.5M8.5 6v5M6 8.5h5"/></svg><span data-t="cvZoom"></span></span></a></div>
+    <figcaption class="hint"><span class="cvc1" data-t="cvCap"></span><span class="cvc2" data-t="cvCap2"></span></figcaption></figure>
   <div class="faq cvgrid">
     <div><h3 data-t="cv1h"></h3><p data-t="cv1p"></p></div>
     <div><h3 data-t="cv2h"></h3><p data-t="cv2p"></p></div>
@@ -434,6 +441,8 @@ footer .logo{font-size:34px}
 const LANGS=['ja','en','ko','zh','tw'];
 // [ja, en, ko, zh-Hans, zh-Hant]
 const T={
+cvZoom:["タップで拡大", "Tap to enlarge", "탭해서 크게 보기", "点击放大", "點擊放大"],
+cvCap2:["各セット：左上はペットの写真、右上は他のアーティストによる施術、下はWonのタッチアップ（猫の右下は治癒後）", "In each set: top left, pet photo; top right, another artist's work; bottom, touch-up by Won (cat, bottom right: healed)", "각 묶음마다 왼쪽 위는 반려동물 사진, 오른쪽 위는 다른 아티스트의 작업, 아래는 Won의 터치업이에요 (고양이 오른쪽 아래는 아문 뒤)", "每组：左上为宠物照片，右上为其他纹身师的作品，下方为 Won 的补色修复（猫咪右下为愈合后）", "每組：左上為寵物照片，右上為其他刺青師的作品，下方為 Won 的補色修復（貓咪右下為癒合後）"],
 cvH:["タッチアップ・カバーアップのご相談の前に", "Before you ask about a touch-up or cover-up", "터치업·커버업 문의 전에 꼭 읽어 주세요", "咨询补色・遮盖之前，请先读一读", "諮詢補色・遮蓋之前，請先讀一讀"],
 cvSub:["最近、他のスタジオで入れたペットタトゥーについて「仕上がりを良くしてほしい」「カバーできますか」というご相談が増えています。大切な子を刻んだタトゥーなのに思っていた姿ではない、というお話を聞くたびに胸が痛み、すべてを元に戻してあげられないときは本当に申し訳ない気持ちになります。", "Lately I've been getting more and more requests to fix pet tattoos done elsewhere: \"Can you make it better?\" \"Can you cover it?\" Every time I hear that a tattoo of someone's beloved pet didn't turn out the way they hoped, it hurts, and when I can't fully fix it, I feel truly sorry.", "최근 다른 곳에서 받은 반려동물 타투의 완성도를 올려 달라는, 혹은 커버가 되냐는 문의가 계속 늘고 있습니다. 소중한 아이를 새긴 타투인데 원하던 모습이 아니라는 이야기를 들을 때마다 저도 속상하고, 다 되돌려 드리지 못할 때는 정말 미안한 마음이 듭니다.", "最近，越来越多人拿着在其他地方纹的宠物纹身来问我“能不能把完成度提高一点”“能不能遮盖”。每次听到为心爱的宝贝纹下的图案却不是想要的样子，我都很难过；无法完全修好时，更是觉得非常抱歉。", "最近，越來越多人拿著在其他地方刺的寵物刺青來問我「能不能把完成度提高一點」「能不能遮蓋」。每次聽到為心愛的寶貝刺下的圖案卻不是想要的樣子，我都很難過；無法完全修好時，更是覺得非常抱歉。"],
 cvCap:["左から：ペットの写真 → 他のアーティストによる施術 → Wonのタッチアップ（いちばん下の右端は治癒後）", "Left to right: pet photo → another artist's work → touch-up by Won (bottom right: healed)", "왼쪽부터: 반려동물 사진 → 다른 아티스트의 작업 → Won의 터치업 (맨 아래 오른쪽은 아문 뒤)", "从左到右：宠物照片 → 其他纹身师的作品 → Won 的补色修复（最下排最右为愈合后）", "從左到右：寵物照片 → 其他刺青師的作品 → Won 的補色修復（最下排最右為癒合後）"],
