@@ -199,6 +199,11 @@ legend{font-weight:700;margin-bottom:6px;font-size:14px}
 .faq h3{margin:0 0 4px;font-size:15px;display:flex;gap:6px;align-items:center}
 .faq h3::before{content:"✓";color:var(--olive);font-weight:700}
 .faq p{margin:0;font-size:13.5px;color:var(--mute)}
+.cvfig{margin:0 0 4px}.cvfig img{width:100%;height:auto;border-radius:14px}.cvfig figcaption{margin-top:8px}
+.cvgrid h3::before{content:"!";color:var(--red)}
+.cvloss{margin-top:14px;border:2px solid var(--red);border-radius:14px;padding:12px 16px;font-size:14px;background:var(--bg)}
+.cvloss ul{margin:6px 0 0;padding-left:1.2em}.cvloss li b{color:var(--red);margin-right:6px}
+.cvnote{margin:14px 0 0;padding:14px 16px;border-radius:14px;background:var(--yel);font-size:14px}
 .ask{margin:12px 0 0;font-size:14px;color:var(--mute)}.ask a{color:inherit;font-weight:700}
 @media(max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}}
 .dep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:36px}
@@ -365,6 +370,21 @@ footer .logo{font-size:34px}
   </div>
 </div></section>
 
+<section class="band cv" id="coverup" style="padding-top:0"><div class="wrap">
+  <h2 data-t="cvH"></h2>
+  <p class="sub" data-t="cvSub"></p>
+  <figure class="cvfig"><a href="img/coverup.jpg" target="_blank" rel="noopener"><img src="img/coverup.jpg" width="2000" height="1689" alt="Pet tattoo touch-ups: original photo, other artist's work, touch-up by Won" loading="lazy"></a>
+    <figcaption class="hint" data-t="cvCap"></figcaption></figure>
+  <div class="faq cvgrid">
+    <div><h3 data-t="cv1h"></h3><p data-t="cv1p"></p></div>
+    <div><h3 data-t="cv2h"></h3><p data-t="cv2p"></p></div>
+    <div><h3 data-t="cv3h"></h3><p data-t="cv3p"></p></div>
+  </div>
+  <div class="cvloss"><b data-t="cvLH"></b>
+    <ul><li data-t="cvL1"></li><li data-t="cvL2"></li><li data-t="cvL3"></li></ul></div>
+  <p class="cvnote" data-t="cvNote"></p>
+</div></section>
+
 <section class="band" id="booking" style="background:var(--card)"><div class="wrap">
   <h2 data-t="bH">ご予約の流れ</h2>
   <p class="sub" data-t="bSub">InstagramのDMからご連絡ください。</p>
@@ -414,6 +434,20 @@ footer .logo{font-size:34px}
 const LANGS=['ja','en','ko','zh','tw'];
 // [ja, en, ko, zh-Hans, zh-Hant]
 const T={
+cvH:["タッチアップ・カバーアップのご相談の前に", "Before you ask about a touch-up or cover-up", "터치업·커버업 문의 전에 꼭 읽어 주세요", "咨询补色・遮盖之前，请先读一读", "諮詢補色・遮蓋之前，請先讀一讀"],
+cvSub:["最近、他のスタジオで入れたペットタトゥーについて「仕上がりを良くしてほしい」「カバーできますか」というご相談が増えています。大切な子を刻んだタトゥーなのに思っていた姿ではない、というお話を聞くたびに胸が痛み、すべてを元に戻してあげられないときは本当に申し訳ない気持ちになります。他のアーティストを批判するためではなく、同じことが起きないように、タトゥーを選ぶときに確かめていただきたいことをまとめました。", "Lately I've been getting more and more requests to fix pet tattoos done elsewhere: \"Can you make it better?\" \"Can you cover it?\" Every time I hear that a tattoo of someone's beloved pet didn't turn out the way they hoped, it hurts, and when I can't fully fix it, I feel truly sorry. This isn't meant to criticize other artists. It's here so the same thing doesn't happen to you: a few things worth checking before you choose an artist.", "최근 다른 곳에서 받은 반려동물 타투의 완성도를 올려 달라는, 혹은 커버가 되냐는 문의가 계속 늘고 있습니다. 소중한 아이를 새긴 타투인데 원하던 모습이 아니라는 이야기를 들을 때마다 저도 속상하고, 다 되돌려 드리지 못할 때는 정말 미안한 마음이 듭니다. 다른 아티스트를 탓하려는 글이 아니라, 같은 일이 생기지 않도록 타투를 고르실 때 확인하실 점을 적어 둡니다.", "最近，越来越多人拿着在其他地方纹的宠物纹身来问我“能不能把完成度提高一点”“能不能遮盖”。每次听到为心爱的宝贝纹下的图案却不是想要的样子，我都很难过；无法完全修好时，更是觉得非常抱歉。写这些不是为了批评其他纹身师，而是希望同样的事不再发生，整理了选择纹身师时值得确认的几点。", "最近，越來越多人拿著在其他地方刺的寵物刺青來問我「能不能把完成度提高一點」「能不能遮蓋」。每次聽到為心愛的寶貝刺下的圖案卻不是想要的樣子，我都很難過；無法完全修好時，更是覺得非常抱歉。寫這些不是為了批評其他刺青師，而是希望同樣的事不再發生，整理了選擇刺青師時值得確認的幾點。"],
+cvCap:["左から：ペットの写真 → 他のアーティストによる施術 → Wonのタッチアップ（いちばん下の右端は治癒後）", "Left to right: pet photo → another artist's work → touch-up by Won (bottom right: healed)", "왼쪽부터: 반려동물 사진 → 다른 아티스트의 작업 → Won의 터치업 (맨 아래 오른쪽은 아문 뒤)", "从左到右：宠物照片 → 其他纹身师的作品 → Won 的补色修复（最下排最右为愈合后）", "從左到右：寵物照片 → 其他刺青師的作品 → Won 的補色修復（最下排最右為癒合後）"],
+cv1h:["誇張された宣伝に気をつけて", "Watch out for exaggerated claims", "과장된 홍보를 조심하세요", "小心夸大的宣传", "小心誇大的宣傳"],
+cv1p:["「東京初のタトゥースタジオ」「初のペット専門アーティスト」など、「初」「唯一」といった言葉で目を引く宣伝が最近増えています。こうした言葉よりも、実際の作品を先に確かめてください。", "Ads that grab attention with words like \"first\" or \"only\" (such as \"Tokyo's first tattoo studio\" or \"the first pet tattoo artist\") have become common lately. Look at the actual work before the slogans.", "‘도쿄 최초의 타투 스튜디오’, ‘최초의 반려동물 아티스트’처럼 ‘최초’, ‘유일’ 같은 말로 눈길을 끄는 홍보가 최근 많이 늘었습니다. 이런 문구보다 실제 작업 결과를 먼저 확인해 주세요.", "最近常见用“首家”“唯一”等字眼吸引眼球的宣传，例如“东京首家纹身工作室”“首位宠物纹身师”。比起这些口号，请先看实际作品。", "最近常見用「首家」「唯一」等字眼吸引目光的宣傳，例如「東京首家刺青工作室」「首位寵物刺青師」。比起這些口號，請先看實際作品。"],
+cv2h:["治癒後の発色レビューを確認", "Check healed-result reviews", "아문 뒤 발색 후기를 확인하세요", "确认愈合后的显色评价", "確認癒合後的顯色評價"],
+cv2p:["施術直後の写真は誰でもきれいに見えます。治癒後の発色レビューが多いアーティストほど信頼でき、そのレビューをアーティスト本人ではなく実際のお客様が投稿していれば、なお安心です。", "Any tattoo looks good right after it's done. The more healed-result reviews an artist has, the more you can trust them, and it's even better when those reviews are posted by real clients, not by the artist.", "시술 직후 사진은 누구나 예뻐 보입니다. 아문 뒤 발색 후기가 많은 아티스트일수록 믿을 수 있고, 그 후기를 아티스트가 아니라 실제 손님이 직접 올렸다면 더 좋습니다.", "刚纹完的照片谁都好看。愈合后显色评价越多的纹身师越值得信赖；如果这些评价是真实顾客自己发布的，而不是纹身师本人发的，就更好了。", "剛刺完的照片誰都好看。癒合後顯色評價越多的刺青師越值得信賴；如果這些評價是真實顧客自己發布的，而不是刺青師本人發的，就更好了。"],
+cv3h:["カバーアップには限界があります", "Cover-ups have limits", "커버업에는 한계가 있어요", "遮盖是有极限的", "遮蓋是有極限的"],
+cv3p:["カバーアップ・修正では、最初から入れるより良い仕上がりにはできません。すでに入っているものを、元のデザインにできるだけ近づけて復元する作業です。図案やサイズが大きいほど難しく、真っ白な犬のように明るい色が中心のデザインは、ほぼ修正できません。", "A cover-up or fix can't turn out better than a tattoo done right from the start. It's about restoring what's already there as close to the original design as possible. The larger the design, the harder it gets, and designs built mostly on light tones, like a pure white dog, are almost impossible to fix.", "커버업·수정은 처음부터 잘 새긴 타투보다 더 좋게 만들 수 없습니다. 이미 새겨진 것을 원래 디자인에 최대한 가깝게 복구하는 작업이에요. 도안과 사이즈가 클수록 어렵고, 완전히 하얀 강아지처럼 밝은 색이 중심인 디자인은 사실상 수정이 불가능합니다.", "遮盖或修改，无法做得比一开始就纹好的更好。它是把已经纹上的图案，尽量恢复到接近原本设计的样子。图案和尺寸越大越难；像全白的小狗这样以浅色为主的设计，几乎无法修改。", "遮蓋或修改，無法做得比一開始就刺好的更好。它是把已經刺上的圖案，盡量恢復到接近原本設計的樣子。圖案和尺寸越大越難；像全白的小狗這樣以淺色為主的設計，幾乎無法修改。"],
+cvLH:["選び方を間違えると、こんな負担が", "What a wrong choice can cost you", "잘못 고르면 이런 부담이 생겨요", "选错了，会带来这些负担", "選錯了，會帶來這些負擔"],
+cvL1:["<b>費用</b>最初の料金に加えて、通常より20〜30%高いカバーアップ料金がかかり、結果的に2倍以上になります。", "<b>Cost</b> On top of the first tattoo, a cover-up usually costs 20–30% more than a regular tattoo, so you end up paying more than double.", "<b>비용</b> 처음 낸 비용에 더해, 보통 일반 요금보다 20~30% 비싼 커버업 비용이 들어 결국 2배 이상을 쓰게 됩니다.", "<b>费用</b> 在第一次的费用之外，遮盖通常比一般价格贵20〜30%，最后花费会超过2倍。", "<b>費用</b> 在第一次的費用之外，遮蓋通常比一般價格貴20〜30%，最後花費會超過2倍。"],
+cvL2:["<b>時間</b>通常の施術より時間がかかります。", "<b>Time</b> It takes longer than a regular session.", "<b>시간</b> 일반 작업보다 시간이 더 오래 걸립니다.", "<b>时间</b> 比一般纹身花更长时间。", "<b>時間</b> 比一般刺青花更長時間。"],
+cvL3:["<b>仕上がり</b>最初に望んでいたデザインを完璧に入れることはできません。", "<b>Result</b> The design you originally wanted can't be tattooed perfectly.", "<b>결과</b> 처음 원했던 디자인을 완벽하게 새길 수는 없습니다.", "<b>效果</b> 无法完美纹出当初想要的设计。", "<b>效果</b> 無法完美刺出當初想要的設計。"],
+cvNote:["そのため、カバーアップのご相談には「元のデザインを新しい部位に入れたほうが、きれいに仕上がり、料金もずっとお安くなります」とお伝えしています。それでも修正をご希望の場合、最近は被害が増えていることもあり、ほとんどのケースでカバーアップの追加料金なしに、上のサイズ別料金で施術しています。（カバーが難しいと判断した場合は、正直にお伝えします。）", "That's why, whenever I get a cover-up request, I always say: \"If you put the original design on a new spot, it'll look better and cost much less.\" If you still want it fixed, these days, with so many cases like this, I do most of them at the regular size-based prices above, with no cover-up surcharge. (If I think a cover-up would be too difficult, I'll tell you honestly.)", "그래서 커버업 문의를 받으면 늘 “원래 디자인을 차라리 새로운 부위에 새기시면 더 예쁘게 나오고, 비용도 훨씬 저렴해요”라고 안내해 드립니다. 그래도 수정을 원하신다면, 요즘은 피해 사례가 많아져서 대부분 커버업 추가 비용 없이 위의 사이즈별 요금으로 작업해 드리고 있습니다. (커버가 어렵다고 판단되는 경우에는 솔직하게 말씀드릴게요.)", "所以每次收到遮盖咨询，我都会说：“把原本的设计纹在新的部位，会更好看，价格也便宜得多。”如果您仍希望修改，由于最近受害的情况变多，大多数情况下我不加收遮盖费用，按照上面的尺寸价格来做。（如果判断很难遮盖，我会如实告诉您。）", "所以每次收到遮蓋諮詢，我都會說：「把原本的設計刺在新的部位，會更好看，價格也便宜得多。」如果您仍希望修改，由於最近受害的情況變多，大多數情況下我不加收遮蓋費用，按照上面的尺寸價格來做。（如果判斷很難遮蓋，我會如實告訴您。）"],
 navPrice:['料金表','Prices','가격표','价格表','價目表'],
 navAdd:['追加デザイン','Add-ons','추가 디자인','追加设计','追加設計'],
 navCalc:['見積もり','Estimate','견적','估价','估價'],
