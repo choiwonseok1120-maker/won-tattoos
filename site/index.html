@@ -216,8 +216,9 @@ legend{font-weight:700;margin-bottom:6px;font-size:14px}
 @media(max-width:600px){
 .rvlist{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px);scrollbar-width:none}
 .rvlist::-webkit-scrollbar{display:none}
-.rvlist>li{flex:0 0 86%;scroll-snap-align:start;margin:0}
-.rv a{height:min(68vh,540px);display:flex;align-items:center;justify-content:center;padding:0;overflow:hidden;background:#8baad6}
+.rvlist>li{flex:0 0 calc(50% - 6px);scroll-snap-align:start;margin:0}
+.rv a{height:clamp(240px,46vh,340px);display:flex;align-items:center;justify-content:center;padding:0;overflow:hidden;background:#8baad6;border-radius:12px}
+.rv .zoom{right:6px;top:6px;padding:5px}.rv .zoom .zt{display:none}
 .rv img{width:100%;height:100%;object-fit:contain;border-radius:0}
 .rvdots{display:flex;justify-content:center;gap:8px;margin-top:14px}
 .rvdots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--line);cursor:pointer}
@@ -605,7 +606,7 @@ const OPTS=[['opt-1','oShort','¥3,000〜5,000'],['opt-2','oDecoS','¥15,000'],[
 const WORKS=['corgi-tattoo','ex-cat','collie-tattoo','multi-2','ex-doberman','ragdoll-tattoo','ex-chipmunk','tabby-tattoo','multi-1','ex-paw','multi-3'];
 // お客様の声: 新しいレビューは下に1行追加（画像は img/reviews/ に置く） [画像ファイル, 幅, 高さ]
 const REVIEWS=[
-['r01.jpg',1000,920],
+['r01.jpg',1000,979],
 ['r03.jpg',1000,1718],
 ['r04.jpg',1000,1477],
 ];
@@ -632,8 +633,8 @@ const renderLabels=()=>{
   $('deco').innerHTML=DECO.map((d,i)=>`<label><input type="radio" name="dc" id="dc${i}" value="${d.v}"${String(d.v)===dv?' checked':''}><span>${tr(d.k)}${d.v?' <b class="num">+'+yen(d.v)+'</b>':''}</span></label>`).join('');
   $('alist').innerHTML=ADD.map(a=>`<li><span>${tr(a.k)}</span><b>+${rng(a.min,a.max)}</b></li>`).join('')+`<li><span>${tr('aDeco')}<small><span class="nw">${tr('sm')} ¥15,000</span> · <span class="nw">${tr('md')} ¥20,000</span> · <span class="nw">${tr('lg')} ¥25,000</span></small></span><b>+¥15,000〜25,000</b></li>`;
   $('opts').innerHTML=OPTS.map(o=>`<div class="opt"><div class="pair"><img src="img/${o[0]}-a.jpg" alt="" loading="lazy"><img src="img/${o[0]}-b.jpg" alt="${tr(o[1])}" loading="lazy"></div><p><span>${tr(o[1])}</span><b>+${o[2]}</b></p></div>`).join('');
-  $('rvlist').innerHTML=REVIEWS.map(r=>`<li><figure class="rv"><a href="img/reviews/${r[0]}" target="_blank" rel="noopener"><img src="img/reviews/${r[0]}" width="${r[1]}" height="${r[2]}" alt="${tr('rvH')}" loading="lazy"><span class="zoom"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.5 12.5l4.5 4.5M8.5 6v5M6 8.5h5"/></svg>${tr('cvZoom')}</span></a></figure></li>`).join('');
-  $('rvdots').innerHTML=REVIEWS.map((r,i)=>`<button type="button" aria-label="${i+1}"${i===0?' aria-current="true"':''}></button>`).join('');
+  $('rvlist').innerHTML=REVIEWS.map(r=>`<li><figure class="rv"><a href="img/reviews/${r[0]}" target="_blank" rel="noopener"><img src="img/reviews/${r[0]}" width="${r[1]}" height="${r[2]}" alt="${tr('rvH')}" loading="lazy"><span class="zoom"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.5 12.5l4.5 4.5M8.5 6v5M6 8.5h5"/></svg><span class="zt">${tr('cvZoom')}</span></span></a></figure></li>`).join('');
+  rvDots();
 };
 const calc=()=>{
   const st=f.st.value;
@@ -669,9 +670,13 @@ const setLang=l=>{
 };
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 {const rl=$('rvlist'),rd=$('rvdots');
- const cur=()=>{const w=rl.firstElementChild?rl.firstElementChild.offsetWidth+12:1;return Math.round(rl.scrollLeft/w);};
- rl.addEventListener('scroll',()=>{const i=cur();[...rd.children].forEach((b,j)=>b.setAttribute('aria-current',j===i));},{passive:true});
- rd.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=[...rd.children].indexOf(b);const li=rl.children[i];if(li)rl.scrollTo({left:li.offsetLeft-rl.firstElementChild.offsetLeft,behavior:'smooth'});});}
+ const step=()=>rl.firstElementChild?rl.firstElementChild.offsetWidth+12:1;
+ const cur=()=>Math.round(rl.scrollLeft/step());
+ const mark=()=>{const i=cur();[...rd.children].forEach((b,j)=>b.setAttribute('aria-current',j===i));};
+ window.rvDots=()=>{const vis=Math.max(1,Math.round((rl.clientWidth+12)/step()));const n=Math.max(1,rl.children.length-vis+1);rd.innerHTML=n>1?Array.from({length:n},(_,k)=>`<button type="button" aria-label="${k+1}"></button>`).join(''):'';mark();};
+ rl.addEventListener('scroll',mark,{passive:true});
+ window.addEventListener('resize',rvDots);
+ rd.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=[...rd.children].indexOf(b);rl.scrollTo({left:k*step(),behavior:'smooth'});});}
 let saved=null;try{saved=localStorage.getItem('won-lang')}catch(e){}
 const nl=(navigator.language||'ja').toLowerCase();
 setLang(saved||(nl.startsWith('ko')?'ko':/^zh-(tw|hk|mo|hant)/.test(nl)?'tw':nl.startsWith('zh')?'zh':'ja'));
