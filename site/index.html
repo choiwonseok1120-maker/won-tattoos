@@ -207,13 +207,14 @@ legend{font-weight:700;margin-bottom:6px;font-size:14px}
 .cvfig .cvset{display:grid;grid-template-columns:1fr 1fr;gap:3px;border-radius:12px;overflow:hidden;background:var(--line)}
 .cvset img{width:100%;height:auto;aspect-ratio:800/896;object-fit:cover}.cvset img.w{grid-column:1/-1;aspect-ratio:1400/784}}
 /* customer reviews */
-.rvlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;align-items:start;margin:0;padding:0;list-style:none}
+.rvlist{columns:3 300px;column-gap:18px;margin:0;padding:0;list-style:none}
+.rvlist>li{break-inside:avoid;margin-bottom:18px}
 .rv{margin:0}
 .rv a{display:block;position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px}
 .rv img{width:100%;height:auto;border-radius:10px}
 .rv figcaption{margin:10px 4px 0;font-size:14px;line-height:1.5}
 @media(max-width:600px){.rvlist{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px);padding-bottom:6px;scrollbar-width:none}
-.rvlist::-webkit-scrollbar{display:none}.rvlist>li{flex:0 0 86%;scroll-snap-align:start}}
+.rvlist::-webkit-scrollbar{display:none}.rvlist>li{flex:0 0 86%;scroll-snap-align:start;margin-bottom:0}}
 .cvgrid h3::before{content:"!";color:var(--red)}
 .cvloss{margin-top:14px;border:2px solid var(--red);border-radius:14px;padding:12px 16px;font-size:14px;background:var(--bg)}
 .cvloss ul{margin:6px 0 0;padding-left:1.2em}.cvloss li b{color:var(--red);margin-right:6px}
